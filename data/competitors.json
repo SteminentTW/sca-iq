@@ -994,9 +994,13 @@
     "mechanism": "AAVhu68 基因療法<br>密碼子最佳化 FXN cDNA<br><b>雙途徑遞送</b>：雙側齒狀核＋靜脈",
     "indication": "Friedreich's Ataxia",
     "phase": "Ph1b 收案中",
-    "status": "首次人體、開放標籤劑量探索試驗 <b>NCT07180355</b>：2025/10/22 啟動、n≈10（可行走與不可行走兩世代）、追蹤約 5 年，主要指標為 12 個月治療相關不良事件；站點 UCLA、俄亥俄州立大學、費城兒童醫院。<b style=\"color:#ffce7a\">值得留意的是遞送策略——直接注輸小腦齒狀核＋靜脈的雙途徑</b>，正是為解決 Biogen BIIB132 當年「標的正確、載具未能送達深部小腦」的同一難題；若安全性成立，將是 polyQ／SCA 基因療法遞送路線的重要參照。目前僅 FA 適應症，未見延伸至 SCA。",
+    "status": "首次人體、開放標籤劑量探索試驗 <b>NCT07180355</b>：2025/10/22 啟動、n≈10（可行走與不可行走兩世代）、追蹤約 5 年，主要指標為 12 個月治療相關不良事件；站點 UCLA、俄亥俄州立大學、費城兒童醫院。<b style=\"color:#ffce7a\">值得留意的是遞送策略——直接注輸小腦齒狀核＋靜脈的雙途徑</b>，正是為解決 Biogen BIIB132 當年「標的正確、載具未能送達深部小腦」的同一難題；若安全性成立，將是 polyQ／SCA 基因療法遞送路線的重要參照。目前僅 FA 適應症，未見延伸至 SCA。 <b>【2026/10/26 公司公告】</b>歐盟執委會授予 SGT-212 治療 FA 之<b>孤兒藥資格</b>；截至 <b>2026/10/05</b> 已有 <b>5 名</b>受試者接受給藥，公司稱<b>未觀察到治療相關嚴重不良事件</b>；預計 <b>2027 Q1</b> 公布初步臨床資料（公告未含任何療效數據）。",
     "threatLabel": "低(FA)",
     "links": [
+      {
+        "label": "公司新聞稿 ↗ 2026/10/26（StockTitan 轉載）",
+        "url": "https://www.stocktitan.net/news/SLDB/solid-biosciences-announces-european-commission-orphan-designation-6dsio34qnaoq.html"
+      },
       {
         "label": "試驗 ↗ NCT07180355",
         "url": "https://clinicaltrials.gov/study/NCT07180355"
@@ -1012,9 +1016,13 @@
       "mechanism": "AAVhu68 gene therapy<br>codon-optimised FXN cDNA<br><b>dual-route delivery</b>: bilateral dentate nucleus plus IV",
       "indication": "Friedreich's ataxia",
       "phase": "Ph1b recruiting",
-      "status": "First-in-human, open-label, dose-finding trial <b>NCT07180355</b>: started 2025/10/22, n≈10 across ambulatory and non-ambulatory cohorts, ~5 years of follow-up, with TEAEs at month 12 as the primary endpoint; sites are UCLA, Ohio State University and Children's Hospital of Philadelphia. <b style=\"color:#ffce7a\">The notable feature is the delivery strategy — direct infusion into the cerebellar dentate nucleus combined with an IV dose</b>, aimed at the same problem encountered by Biogen's BIIB132 (right target, but the vehicle could not reach the deep cerebellum). If the safety profile holds, it becomes an important reference for gene-therapy delivery in polyQ and SCA. The programme is currently in FA only, with no announced extension to SCA.",
+      "status": "First-in-human, open-label, dose-finding trial <b>NCT07180355</b>: started 2025/10/22, n≈10 across ambulatory and non-ambulatory cohorts, ~5 years of follow-up, with TEAEs at month 12 as the primary endpoint; sites are UCLA, Ohio State University and Children's Hospital of Philadelphia. <b style=\"color:#ffce7a\">The notable feature is the delivery strategy — direct infusion into the cerebellar dentate nucleus combined with an IV dose</b>, aimed at the same problem encountered by Biogen's BIIB132 (right target, but the vehicle could not reach the deep cerebellum). If the safety profile holds, it becomes an important reference for gene-therapy delivery in polyQ and SCA. The programme is currently in FA only, with no announced extension to SCA. <b>[Company announcement 2026/10/26]</b> The European Commission granted SGT-212 <b>orphan designation</b> for FA; <b>five participants</b> had been dosed as of <b>2026/10/05</b>, with the company reporting <b>no treatment-related serious adverse events</b>; initial clinical data are expected in <b>Q1 2027</b> (the announcement contains no efficacy data).",
       "threatLabel": "Low (FA)",
       "links": [
+        {
+          "label": "Company release ↗ 2026/10/26 (StockTitan copy)",
+          "url": "https://www.stocktitan.net/news/SLDB/solid-biosciences-announces-european-commission-orphan-designation-6dsio34qnaoq.html"
+        },
         {
           "label": "Trial ↗ NCT07180355",
           "url": "https://clinicaltrials.gov/study/NCT07180355"

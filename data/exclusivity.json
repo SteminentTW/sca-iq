@@ -181,5 +181,23 @@
       "status": "Designation granted (FDA orphan drug designation announced 2021/06/30); clinical-stage (Ph1/2 pivotal SUNRISE-FA 2 ongoing), exclusivity not started",
       "note": "→ The FDA announced orphan drug and rare pediatric disease designations for LX2006 on 2021/06/30; the company has since disclosed Fast Track and RMAT designations as well. The European Commission separately granted an orphan designation (exact announcement date not found in this review). The programme remains Ph1/2 (including the pivotal trial NCT07721025) and is unapproved, so the 7-year (US) / 10-year (EU) market exclusivity awaits approval; a BLA approval could also carry a transferable priority review voucher."
     }
+  },
+  {
+    "id": "solid-sgt212",
+    "competitor": "Solid Biosciences",
+    "asset": "SGT-212",
+    "region": "美國 FDA／歐盟 EC",
+    "type": "孤兒藥 · 罕見兒科疾病 · Fast Track（FDA）；孤兒藥（EC）",
+    "status": "資格已取得（歐盟孤兒藥資格 2026/10/26 公告）；臨床階段（Ph1b），市場獨占未啟動",
+    "note": "→ 公司 2026/10/26 公告歐盟執委會授予 FA 孤兒藥資格，並稱另持有 FDA 快速通道、孤兒藥與罕見兒科疾病資格（該公告未載 FDA 各資格核予日期）。尚未核准，市場獨占須待核准後啟動。",
+    "url": "https://www.stocktitan.net/news/SLDB/solid-biosciences-announces-european-commission-orphan-designation-6dsio34qnaoq.html",
+    "en": {
+      "competitor": "Solid Biosciences",
+      "asset": "SGT-212",
+      "region": "US FDA / EU EC",
+      "type": "Orphan Drug · Rare Pediatric Disease · Fast Track (FDA); Orphan designation (EC)",
+      "status": "Designation granted (EU orphan designation announced 2026/10/26); clinical-stage (Ph1b), exclusivity not started",
+      "note": "→ The company announced on 2026/10/26 that the European Commission granted an orphan designation for FA, and stated it also holds FDA Fast Track, Orphan Drug and Rare Pediatric Disease designations (the release gives no FDA grant dates). Unapproved, so market exclusivity awaits approval."
+    }
   }
 ]

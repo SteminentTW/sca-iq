@@ -414,14 +414,14 @@
     "drug": "SGT-212",
     "mechanism": "AAVhu68 基因療法（密碼子最佳化 FXN cDNA）<br>雙途徑：雙側齒狀核直接注輸＋靜脈輸注",
     "phase": "Ph1b",
-    "status": "收案中（首次人體、開放標籤、劑量探索；2025/10/22 啟動、n≈10、含可行走與不可行走兩世代，追蹤約 5 年；主要指標為 12 個月治療相關不良事件發生率與嚴重度。站點：UCLA、俄亥俄州立大學、費城兒童醫院）",
+    "status": "收案中（首次人體、開放標籤、劑量探索；2025/10/22 啟動、n≈10、含可行走與不可行走兩世代，追蹤約 5 年；主要指標為 12 個月治療相關不良事件發生率與嚴重度。站點：UCLA、俄亥俄州立大學、費城兒童醫院）。<b>【公司 2026/10/26 公告】</b>截至 2026/10/05 已給藥 <b>5 人</b>，公司稱未觀察到治療相關嚴重不良事件；初步臨床資料預計 2027 Q1",
     "sponsor": "Solid Biosciences",
     "us": false,
     "url": "https://clinicaltrials.gov/study/NCT07180355",
     "en": {
       "mechanism": "AAVhu68 gene therapy (codon-optimised FXN cDNA)<br>dual route: bilateral intradentate nucleus infusion plus IV infusion",
       "phase": "Ph1b",
-      "status": "Recruiting (first-in-human, open-label, dose-finding; started 2025/10/22, n≈10 across ambulatory and non-ambulatory cohorts, ~5 years of follow-up; primary endpoint is incidence and severity of TEAEs at month 12. Sites: UCLA, Ohio State University, Children's Hospital of Philadelphia)",
+      "status": "Recruiting (first-in-human, open-label, dose-finding; started 2025/10/22, n≈10 across ambulatory and non-ambulatory cohorts, ~5 years of follow-up; primary endpoint is incidence and severity of TEAEs at month 12. Sites: UCLA, Ohio State University, Children's Hospital of Philadelphia). <b>[Company announcement 2026/10/26]</b> <b>Five participants</b> dosed as of 2026/10/05, with no treatment-related serious adverse events reported by the company; initial clinical data expected in Q1 2027",
       "sponsor": "Solid Biosciences"
     }
   },

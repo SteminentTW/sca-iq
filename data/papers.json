@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43089109",
+    "date": "2026-11-17",
+    "dateDisplay": "2026/11/17",
+    "title": "Targeting Nrf2 Signaling in Friedreich's Ataxia Cardiomyopathy: Sex-Dependent Therapeutic Responses to Dimethyl Fumarate and Omaveloxolone.",
+    "journal": "Antioxidants (Basel) · Figueroa F、…、Dedkova EN 等（美國加州大學戴維斯分校等）",
+    "tag": "FA 心肌病變 · 臨床前",
+    "note": "→ <b>小鼠模型（誘導式 frataxin 基因敲低）臨床前研究，非人體資料</b>：dimethyl fumarate（DMF）與 omaveloxolone 皆啟動 Nrf2 訊號；DMF 部分改善雄鼠心臟功能但舒張功能異常仍在；omaveloxolone 組出現<b>雌鼠特有的心電生理異常（含心律不整負擔增加）</b>且纖維化重塑持續。作者結論為單靠活化 Nrf2 不足以逆轉 FA 心肌病變。不能據此推論人體用藥安全性。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43089109/",
+    "urlLabel": "論文 ↗ PubMed 43089109",
+    "en": {
+      "tag": "FA cardiomyopathy · preclinical",
+      "journal": "Antioxidants (Basel) · Figueroa F, …, Dedkova EN et al. (University of California, Davis and others, USA)",
+      "note": "→ <b>A preclinical mouse study (inducible frataxin-knockdown model), not human data</b>: dimethyl fumarate (DMF) and omaveloxolone both activated Nrf2 signalling; DMF partially improved cardiac function in males while diastolic dysfunction persisted; omaveloxolone treatment was associated with <b>female-specific electrophysiological abnormalities (including increased arrhythmic burden)</b> and persistent fibrotic remodelling. The authors conclude Nrf2 activation alone is insufficient to reverse FA cardiomyopathy. No inference about human safety can be drawn from this.",
+      "urlLabel": "Paper ↗ PubMed 43089109"
+    }
+  },
+  {
     "id": "pubmed:43086542",
     "date": "2026-11-26",
     "dateDisplay": "2026/11/26",

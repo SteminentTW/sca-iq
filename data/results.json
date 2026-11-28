@@ -1,5 +1,35 @@
 [
   {
+    "id": "solid-sgt212-falcon-interim-2026-10",
+    "date": "2026-10-26",
+    "dateDisplay": "2026/10",
+    "competitor": "Solid Biosciences",
+    "drug": "SGT-212",
+    "trial": "NCT07180355（FALCON，Ph1b）",
+    "sourceType": "新聞稿",
+    "level": "info",
+    "readout": "公司 <b>2026/10/26</b> 公告：截至 <b>2026/10/05</b>，首次人體 Ph1b FALCON 試驗已有 <b>5 名</b> Friedreich's Ataxia 受試者接受 SGT-212，<b>公司稱未觀察到治療相關嚴重不良事件、耐受良好</b>。公告<b>未提供任何療效數據</b>，也未交代非嚴重不良事件；初步臨床資料預計 <b>2027 Q1</b>。同一公告揭露歐盟執委會授予孤兒藥資格。",
+    "implication": "→ 屬小樣本早期安全性更新（公司宣稱）。其齒狀核直接注輸＋靜脈的雙途徑遞送，是觀察小腦基因療法遞送可行性的參照；目前僅 FA 適應症。",
+    "links": [
+      {
+        "label": "公司新聞稿 ↗ 2026/10/26（StockTitan 轉載）",
+        "url": "https://www.stocktitan.net/news/SLDB/solid-biosciences-announces-european-commission-orphan-designation-6dsio34qnaoq.html"
+      }
+    ],
+    "en": {
+      "trial": "NCT07180355 (FALCON, Phase 1b)",
+      "sourceType": "Press release",
+      "readout": "The company announced on <b>2026/10/26</b> that, as of <b>2026/10/05</b>, <b>five participants</b> with Friedreich's ataxia had received SGT-212 in the first-in-human Phase 1b FALCON trial, <b>with no treatment-related serious adverse events observed and the therapy well tolerated, per the company</b>. The release gives <b>no efficacy data</b> and does not address non-serious adverse events; initial clinical data are expected in <b>Q1 2027</b>. The same release disclosed the European Commission orphan designation.",
+      "implication": "→ A small, early safety update (company claim). Its dual-route delivery (direct dentate-nucleus infusion plus IV) is a reference point for the feasibility of cerebellar gene-therapy delivery; currently FA only.",
+      "links": [
+        {
+          "label": "Company release ↗ 2026/10/26 (StockTitan copy)",
+          "url": "https://www.stocktitan.net/news/SLDB/solid-biosciences-announces-european-commission-orphan-designation-6dsio34qnaoq.html"
+        }
+      ]
+    }
+  },
+  {
     "id": "larimar-nomlabofusp-bla-complete-2026-11",
     "date": "2026-11-09",
     "dateDisplay": "2026/11",
