@@ -61,6 +61,45 @@
     }
   },
   {
+    "id": "graviton-gv101-icar-invitro-2026-11",
+    "date": "2026-11-23",
+    "dateDisplay": "2026/11",
+    "competitor": "Graviton Bioscience",
+    "drug": "GV101（口服 ROCK2 抑制劑）",
+    "trial": "體外研究（FA 病人來源細胞）；另引用肥胖症 Ph2（NCT06979505）PBMC 資料",
+    "sourceType": "新聞稿",
+    "level": "info",
+    "readout": "公司於<b>2026/11/23</b>公告在 ICAR 2026 以壁報發表：GV101 使 FA 病人來源之 B 淋巴母細胞株 <b>FXN mRNA 與 frataxin 蛋白顯著增加</b>（公司宣稱），aconitase 活性同步改善，不同 GAA 重複長度之纖維母細胞亦見 frataxin 增加。媒體報導稱纖維母細胞 frataxin 回復至健康細胞之<b>至少 45%</b>。所讀來源<b>未載濃度、樣本數或統計數值</b>。PBMC 人體資料來自<b>肥胖成人</b>之 16 週安慰劑對照 Ph2（NCT06979505），並非 FA 病人，應答者定義為 frataxin 平均增加至少 10%，所讀來源未載應答比例。",
+    "implication": "→ 屬<b>體外與非 FA 族群之間接證據</b>，不能據此推論 FA 病人療效；人體驗證待尚未招募之 Ph2a（NCT07870590）。",
+    "links": [
+      {
+        "label": "公司新聞稿 ↗ PR Newswire 2026/11/23",
+        "url": "https://prnewswire.com/news-releases/graviton-bioscience-presents-data-at-icar-2026-showing-gv101-increases-frataxin-in-friedreichs-ataxia-patient-derived-cells-302948192.html"
+      },
+      {
+        "label": "報導 ↗ Friedreich's Ataxia News 2026/11/24",
+        "url": "https://friedreichsataxianews.com/news/gv101-experimental-therapy-boosts-frataxin-fa-patient-cells"
+      }
+    ],
+    "en": {
+      "drug": "GV101 (oral ROCK2 inhibitor)",
+      "trial": "In vitro study (FA patient-derived cells); also cites PBMC data from an obesity Ph2 (NCT06979505)",
+      "sourceType": "Press release",
+      "readout": "On <b>2026/11/23</b> the company announced a poster at ICAR 2026: GV101 <b>significantly increased FXN mRNA and frataxin protein</b> in FA patient-derived B-lymphoblastoid cell lines (company claim), with improved aconitase activity, and also raised frataxin in fibroblasts across a range of GAA repeat lengths. A media report states fibroblast frataxin was restored to <b>at least 45%</b> of healthy-cell levels. The sources read give <b>no concentrations, sample sizes or statistical values</b>. The human PBMC data come from a 16-week placebo-controlled Ph2 in <b>adults with obesity</b> (NCT06979505), not FA patients; responders were defined as an average frataxin increase of at least 10%, and the sources read give no responder proportion.",
+      "implication": "→ This is <b>indirect evidence from cell cultures and a non-FA population</b> and supports no inference about efficacy in FA patients; human testing awaits the not-yet-recruiting Ph2a (NCT07870590).",
+      "links": [
+        {
+          "label": "Company press release ↗ PR Newswire 2026/11/23",
+          "url": "https://prnewswire.com/news-releases/graviton-bioscience-presents-data-at-icar-2026-showing-gv101-increases-frataxin-in-friedreichs-ataxia-patient-derived-cells-302948192.html"
+        },
+        {
+          "label": "News report ↗ Friedreich's Ataxia News 2026/11/24",
+          "url": "https://friedreichsataxianews.com/news/gv101-experimental-therapy-boosts-frataxin-fa-patient-cells"
+        }
+      ]
+    }
+  },
+  {
     "id": "graviton-gv101-fasttrack-2026-11",
     "date": "2026-11-03",
     "dateDisplay": "2026/11",

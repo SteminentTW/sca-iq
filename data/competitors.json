@@ -1206,7 +1206,7 @@
     "mechanism": "選擇性口服 ROCK2 抑制劑<br>公司稱抑制 ROCK1／ROCK2 可提升 FA 細胞模型中 FXN mRNA 與 frataxin 蛋白表現",
     "indication": "Friedreich's Ataxia",
     "phase": "Ph2a 劑量探索（尚未招募）",
-    "status": "2026/10/13 主動掃描新發現之清單外業者，此前未被本平台收錄。隨機雙盲安慰劑對照劑量探索試驗 <b>NCT07870590</b> 尚未招募，預估收案 48 人、16–40 歲基因確診 FA 病人，預估 2026/11 起始，目前僅 1 站（美國 Eatontown, NJ）。公司 2026/08 公告已獲 FDA IND 核准（新膠囊劑型），<b style=\"color:#ffce7a\">宣稱於另一項肥胖症試驗中觀察到病人 PBMC frataxin 上升</b>，為公司自述之臨床證據、未見同儕審查文獻佐證。目前僅規劃 FA 適應症，未見延伸 SCA 之公開資訊。2026/11/03 公司宣布本試驗獲 FDA 快速通道資格，並表示美國收案預計 2026 年第四季啟動。",
+    "status": "2026/10/13 主動掃描新發現之清單外業者，此前未被本平台收錄。隨機雙盲安慰劑對照劑量探索試驗 <b>NCT07870590</b> 尚未招募，預估收案 48 人、16–40 歲基因確診 FA 病人，預估 2026/11 起始，目前僅 1 站（美國 Eatontown, NJ）。公司 2026/08 公告已獲 FDA IND 核准（新膠囊劑型），<b style=\"color:#ffce7a\">宣稱於另一項肥胖症試驗中觀察到病人 PBMC frataxin 上升</b>，為公司自述之臨床證據、未見同儕審查文獻佐證。目前僅規劃 FA 適應症，未見延伸 SCA 之公開資訊。2026/11/03 公司宣布本試驗獲 FDA 快速通道資格，並表示美國收案預計 2026 年第四季啟動。2026/11/23 公司公告於 ICAR 2026 壁報發表<b>體外數據</b>：GV101 提高 FA 病人來源 B 淋巴母細胞株與纖維母細胞之 FXN mRNA 與 frataxin 蛋白；尚無 FA 病人體內數據。",
     "threatLabel": "低(早期)",
     "links": [
       {
@@ -1220,6 +1220,10 @@
       {
         "label": "快速通道資格新聞 ↗ NeurologyLive 2026/11/12",
         "url": "https://www.neurologylive.com/view/gv101-gains-fda-fast-track-status-friedreich-ataxia-ahead-phase-2-trial"
+      },
+      {
+        "label": "ICAR 2026 數據公告 ↗ PR Newswire 2026/11/23",
+        "url": "https://prnewswire.com/news-releases/graviton-bioscience-presents-data-at-icar-2026-showing-gv101-increases-frataxin-in-friedreichs-ataxia-patient-derived-cells-302948192.html"
       }
     ],
     "en": {
@@ -1228,7 +1232,7 @@
       "mechanism": "A selective oral ROCK2 inhibitor<br>the company states that inhibiting ROCK1/ROCK2 raises FXN mRNA and frataxin protein levels in FA cell models",
       "indication": "Friedreich's ataxia",
       "phase": "Ph2a dose-ranging (not yet recruiting)",
-      "status": "An off-list player newly found by the 2026/10/13 active-discovery sweep, not previously recorded on this platform. The randomised, double-blind, placebo-controlled dose-ranging trial <b>NCT07870590</b> is not yet recruiting, targeting 48 genetically confirmed FA patients aged 16–40, with an estimated start of 2026/11 at a single site (Eatontown, NJ, USA) so far. The company announced FDA IND clearance (a new capsule formulation) in 2026/08 and <b style=\"color:#ffce7a\">states it observed a frataxin increase in patient PBMCs in a separate obesity trial</b>, a company-reported clinical claim with no supporting peer-reviewed literature found. The programme is currently planned for FA only, with no announced SCA extension. On 2026/11/03 the company announced FDA Fast Track designation for this trial and stated US enrollment is expected to begin in Q4 2026.",
+      "status": "An off-list player newly found by the 2026/10/13 active-discovery sweep, not previously recorded on this platform. The randomised, double-blind, placebo-controlled dose-ranging trial <b>NCT07870590</b> is not yet recruiting, targeting 48 genetically confirmed FA patients aged 16–40, with an estimated start of 2026/11 at a single site (Eatontown, NJ, USA) so far. The company announced FDA IND clearance (a new capsule formulation) in 2026/08 and <b style=\"color:#ffce7a\">states it observed a frataxin increase in patient PBMCs in a separate obesity trial</b>, a company-reported clinical claim with no supporting peer-reviewed literature found. The programme is currently planned for FA only, with no announced SCA extension. On 2026/11/03 the company announced FDA Fast Track designation for this trial and stated US enrollment is expected to begin in Q4 2026. On 2026/11/23 the company announced <b>in vitro data</b> presented as a poster at ICAR 2026: GV101 raised FXN mRNA and frataxin protein in FA patient-derived B-lymphoblastoid cell lines and fibroblasts; there are no in-body data from FA patients yet.",
       "threatLabel": "Low (early-stage)",
       "links": [
         {
@@ -1242,6 +1246,10 @@
         {
           "label": "Fast Track news ↗ NeurologyLive 2026/11/12",
           "url": "https://www.neurologylive.com/view/gv101-gains-fda-fast-track-status-friedreich-ataxia-ahead-phase-2-trial"
+        },
+        {
+          "label": "ICAR 2026 data release ↗ PR Newswire 2026/11/23",
+          "url": "https://prnewswire.com/news-releases/graviton-bioscience-presents-data-at-icar-2026-showing-gv101-increases-frataxin-in-friedreichs-ataxia-patient-derived-cells-302948192.html"
         }
       ]
     }

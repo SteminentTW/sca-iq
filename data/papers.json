@@ -1,5 +1,24 @@
 [
   {
+    "id": "pubmed:43091883",
+    "date": "2026-11-15",
+    "dateDisplay": "2026/11/15",
+    "title": "Network-Based Analysis Nominates Glucocorticoid Receptor Signaling as a Candidate Pathway in Mutant Androgen Receptor-Responsive SBMA Biology.",
+    "journal": "Int J Mol Sci · Pai TP、Hsiung CN、Lin WH、…、Chan YM（安基生技、美國 NINDS 等）",
+    "tag": "SBMA（polyQ）· 網路分析",
+    "note": "→ <b>生物資訊網路分析，屬假說生成、無實驗或臨床療效資料</b>：比較 SBMA 相關分子網路後，提名糖皮質素受體（GR）訊號為值得進一步研究的候選路徑；公開運動神經元資料之基因集分析在樣本標籤置換檢定下<b>均未達顯著</b>。利益揭露：研究由安基生技資助，部分作者為其員工並持股，NINDS 端有作者透過 CRADA 獲安基支持 AJ201 試驗。",
+    "company": "annji",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43091883/",
+    "urlLabel": "論文 ↗ PubMed 43091883",
+    "en": {
+      "tag": "SBMA (polyQ) · network analysis",
+      "journal": "Int J Mol Sci · Pai TP, Hsiung CN, Lin WH, …, Chan YM (AnnJi Pharmaceutical, US NINDS and others)",
+      "note": "→ <b>A hypothesis-generating bioinformatic network analysis with no experimental or clinical efficacy data</b>: comparing SBMA-related molecular networks, it nominates glucocorticoid receptor (GR) signalling as a candidate pathway for further study; gene-set analysis of public motor-neuron data <b>did not reach significance</b> under sample-label permutation. Disclosures: funded by AnnJi, with some authors being employees and shareholders; an NINDS author receives AnnJi support for the AJ201 trial through a CRADA.",
+      "urlLabel": "Paper ↗ PubMed 43091883"
+    }
+  },
+  {
     "id": "pubmed:43089109",
     "date": "2026-11-17",
     "dateDisplay": "2026/11/17",
