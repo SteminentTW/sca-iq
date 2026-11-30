@@ -903,7 +903,7 @@
     "drug": "人類臍帶間質幹細胞（hUC-MSC）",
     "mechanism": "異體臍帶間質幹細胞輸注",
     "phase": "Ph1/2",
-    "status": "主動掃描新發現（此前未在本平台登錄）。<b>已撤回（WITHDRAWN，原因：資金問題）</b>，實收人數為 0。試驗登錄起始於 2010/01、2011/05 首次登錄上線，登錄狀態於 <b>2026/11/27</b> 更新確認撤回，為歷史性紀錄而非現行計畫。適應症登錄為「Hereditary Ataxia」，中國深圳單一站點。",
+    "status": "主動掃描新發現（此前未在本平台登錄）。<b>已撤回（WITHDRAWN，原因：資金問題）</b>，實收人數為 0。試驗登錄起始於 2010/01、2011/05 首次登錄上線，登錄狀態於 <b>2026/11/27</b> 更新確認撤回，為歷史性紀錄而非現行計畫。適應症登錄為「Hereditary Ataxia」，登錄單一站點為南京大學醫學院附屬鼓樓醫院（中國）。",
     "sponsor": "Shenzhen Beike Bio-Technology Co., Ltd.（中國深圳）",
     "us": false,
     "url": "https://clinicaltrials.gov/study/NCT01360164",
@@ -911,7 +911,7 @@
       "drug": "Human umbilical cord mesenchymal stem cells (hUC-MSC)",
       "mechanism": "Allogeneic umbilical-cord-derived mesenchymal stem cell infusion",
       "phase": "Ph1/2",
-      "status": "Newly surfaced by active scanning (not previously logged on this platform). <b>Withdrawn (reason: funding issues)</b>, with 0 participants actually enrolled. Registration dates back to a 2010/01 start and was first posted 2011/05; the record was updated to confirm withdrawal on <b>2026/11/27</b>, so this is a historical entry rather than an active program. Registered indication is \"Hereditary Ataxia\"; single site in Shenzhen, China.",
+      "status": "Newly surfaced by active scanning (not previously logged on this platform). <b>Withdrawn (reason: funding issues)</b>, with 0 participants actually enrolled. Registration dates back to a 2010/01 start and was first posted 2011/05; the record was updated to confirm withdrawal on <b>2026/11/27</b>, so this is a historical entry rather than an active program. Registered indication is \"Hereditary Ataxia\"; the single registered site is Nanjing Drum Tower Hospital, affiliated with Nanjing University Medical School (China).",
       "sponsor": "Shenzhen Beike Bio-Technology Co., Ltd. (Shenzhen, China)"
     }
   }

@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43108652",
+    "date": "2026-11-29",
+    "dateDisplay": "2026/11/29",
+    "title": "Cup that Shatters Balance: Triggers of Paroxysmal Symptoms in Spinocerebellar Ataxia Type 27B.",
+    "journal": "Mov Disord · Savini B、…、Durr A、Coarelli G（法國巴黎腦研究所 SPATAX/BIOMOV 世代等）",
+    "tag": "SCA27B · 臨床世代",
+    "note": "→ <b>觀察性研究，非療效試驗</b>：分析 177 名 SCA27B 病人陣發性症狀的誘發因子，酒精最常見（66.2%），其次為咖啡因（45.8%；摘要未說明百分比分母）。咖啡因敏感性與 FGF14 GAA 重複長度、SARA 進展速率、起病年齡、性別均無顯著相關。作者建議問診時系統性詢問咖啡因攝取。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108652/",
+    "urlLabel": "論文 ↗ PubMed 43108652",
+    "en": {
+      "tag": "SCA27B · clinical cohort",
+      "journal": "Mov Disord · Savini B, …, Durr A, Coarelli G (Paris Brain Institute SPATAX/BIOMOV cohort and others, France)",
+      "note": "→ <b>An observational study, not an efficacy trial</b>: among 177 SCA27B patients analysed for triggers of paroxysmal symptoms, alcohol was the most common (66.2%), followed by caffeine (45.8%; the abstract does not state the denominator). Caffeine sensitivity was not significantly associated with FGF14 GAA repeat size, SARA progression rate, age at onset or sex. The authors suggest asking systematically about caffeine intake.",
+      "urlLabel": "Paper ↗ PubMed 43108652"
+    }
+  },
+  {
     "id": "pubmed:43091883",
     "date": "2026-11-15",
     "dateDisplay": "2026/11/15",
