@@ -80,17 +80,17 @@
   {
     "id": "isscr-2026",
     "name": "ISSCR Annual Meeting (國際幹細胞研究學會年會)",
-    "date": "2026-07-08",
-    "dateDisplay": "2026/07/08–11",
-    "location": "蒙特婁",
-    "relevance": "幹細胞與再生醫學旗艦會議（本公司 MSC 領域）。<b>2027屆已公布於2027/06/15–18在美國舊金山Moscone West舉行</b>，摘要投稿已開放。",
+    "date": "2027-06-15",
+    "dateDisplay": "2027/06/15–18",
+    "location": "舊金山 Moscone West",
+    "relevance": "幹細胞與再生醫學旗艦會議（本公司 MSC 領域）。2026 屆已於 2026/07/08–11 在蒙特婁舉行；<b>2027 屆已公布於 2027/06/15–18 在美國舊金山 Moscone West 舉行</b>，摘要投稿已開放。",
     "highlight": false,
     "url": "https://www.isscr.org/",
     "competitors": [],
     "en": {
       "name": "ISSCR Annual Meeting",
-      "location": "Montreal",
-      "relevance": "Flagship stem-cell and regenerative-medicine meeting (our MSC field). <b>The 2027 edition has been announced for 2027/06/15–18 at Moscone West, San Francisco, USA</b>; abstract submission has opened."
+      "location": "Moscone West, San Francisco, United States",
+      "relevance": "Flagship stem-cell and regenerative-medicine meeting (our MSC field). The 2026 edition was held 2026/07/08–11 in Montreal; <b>the 2027 edition has been announced for 2027/06/15–18 at Moscone West, San Francisco, USA</b>; abstract submission has opened."
     }
   }
 ]
