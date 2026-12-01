@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:42736322",
+    "date": "2026-11-27",
+    "dateDisplay": "2026/11/27",
+    "title": "Characterising the motif composition and allele length distribution of ZFHX3 GGC repeat expansions in amyotrophic lateral sclerosis.",
+    "journal": "J Hum Genet · Zussa ZN、…、Williams KL、Henden L（澳洲 Macquarie University 等，Project MinE ALS 聯盟）",
+    "tag": "SCA4基因 · 跨疾病遺傳學",
+    "note": "→ <b>基因學研究，非療效試驗</b>：ZFHX3基因GGC重複擴增為SCA4致病原因；本研究檢測該重複序列是否也與ALS相關。分析5785名ALS病例與7982名對照，<b>未發現ZFHX3擴增與ALS風險有顯著關聯</b>；較長等位基因與較晚發病年齡之關聯經Bonferroni校正後未達顯著。研究建立了該重複序列motif組成之多樣性，支持評估神經退化疾病風險時應同時考量motif組成與長度。利益揭露：部分作者接受Biogen、Celosia Therapeutics、Eli Lilly、Astra Zeneca等顧問或研究合作關係。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42736322/",
+    "urlLabel": "論文 ↗ PubMed 42736322",
+    "en": {
+      "tag": "SCA4 gene · cross-disease genetics",
+      "journal": "J Hum Genet · Zussa ZN, …, Williams KL, Henden L (Macquarie University and others, Australia; Project MinE ALS consortium)",
+      "note": "→ <b>A genetics study, not an efficacy trial</b>: a GGC repeat expansion in ZFHX3 causes SCA4; this study tested whether the same repeat is also associated with ALS. Across 5785 ALS cases and 7982 controls, <b>no significant association was found between ZFHX3 expansions and ALS risk</b>; a nominal association between longer alleles and later onset did not survive Bonferroni correction. The study established the diversity of repeat motif composition, supporting consideration of motif composition alongside length when evaluating neurodegenerative disease risk. Disclosures: some authors report consultancy or research relationships with Biogen, Celosia Therapeutics, Eli Lilly and AstraZeneca.",
+      "urlLabel": "Paper ↗ PubMed 42736322"
+    }
+  },
+  {
     "id": "pubmed:43108652",
     "date": "2026-11-29",
     "dateDisplay": "2026/11/29",

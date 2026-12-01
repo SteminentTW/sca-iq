@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-01",
+    "dateDisplay": "2026/12/01",
+    "tag": "每日掃描 · events週檢",
+    "level": "info",
+    "body": "上次真正發布為2026-11-30，缺口0天，屬正常每日掃描。<b>CT.gov</b>五組適應症查詢＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING）共得125筆，逐筆比對既有56筆試驗清單：不在清單內之90筆經逐一核實，均為既昨日已複查排除之同類型項目——純自然史/觀察登記（NCT02741440、NCT04349514）、純數位評估工具（NCT07731971）、非藥物/生物/細胞/基因/RNA療法之裝置或行為介入，或SBMA同義詞擴展誤觸之雄性素受體相關腫瘤試驗（NCT07336446等）——<b>本次CT.gov無新增競品試驗</b>。<b>PubMed</b>近7天（reldate=7）命中4篇，3篇已收錄；新增1篇基因學論文（pubmed:42736322，ZFHX3 GGC重複序列與SCA4致病基因之跨疾病〔ALS〕關聯性分析，未發現顯著關聯）收錄於文獻雷達。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2、Biogen/Ionis BIIB132）：查得內容均為既有已收錄事實（troriluzole FDA CRL、VO659雙年劑量臂、ARO-ATXN2收案中、BIIB132 2023年終止），<b>無新增可查證進展</b>。§1b-2已知資產點名查核上次2026-11-29執行，未滿一週週期，本次不跑。<b>events.json週檢</b>（上次2026-11-23，已逾一週，本次執行）：查核ICAR 2026會後摘要/議程集——官方尚未發布，現有記錄維持不變；新增查得<b>ISSCR 2027年會已公布於2027/06/15–18在美國舊金山Moscone West舉行</b>，已更新events.json。patents.json／exclusivity.json月檢（上次2026-11-23，未滿一個月週期，本次不跑）。",
+    "link": { "label": "詳見 文獻雷達 ↗", "tab": "si", "anchor": "litradar" },
+    "en": {
+      "tag": "Daily scan · events weekly check",
+      "body": "Last confirmed publish was 2026-11-30, a 0-day gap, so this is a normal daily scan. <b>CT.gov</b> five condition-group queries plus the broad discovery scan (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING) returned 125 unique studies; comparing against the existing 56-trial list, the 90 not already recorded were verified one by one and all fall into categories already screened out yesterday — pure natural-history/observational registries (NCT02741440, NCT04349514), a pure digital-assessment tool (NCT07731971), device or behavioural interventions that are not drug/biologic/cell/gene/RNA therapies, or prostate-cancer/androgen-receptor trials caught by the SBMA synonym expansion (e.g. NCT07336446) — <b>no new competitor trial this round</b>. <b>PubMed</b> (reldate=7) returned 4 hits; 3 were already recorded. One new genetics paper was added to the literature radar (pubmed:42736322, a cross-disease (ALS) association analysis of ZFHX3 GGC repeats — the gene underlying SCA4 — which found no significant association). <b>Company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2, Biogen/Ionis BIIB132) surfaced only already-recorded facts (troriluzole FDA CRL, VO659's twice-yearly dosing arm, ARO-ATXN2 still enrolling, BIIB132 discontinued in 2023) — <b>no new verifiable progress</b>. The §1b-2 known-asset roll-call was last run 2026-11-29 and is not yet due on its weekly cadence, so it was skipped today. <b>events.json weekly check</b> (last done 2026-11-23, over a week ago, so run today): checked for post-ICAR-2026 abstracts/proceedings — not yet published, existing record unchanged; found that <b>ISSCR 2027 has been announced for 2027/06/15–18 at Moscone West, San Francisco, USA</b>, and updated events.json accordingly. patents.json/exclusivity.json monthly check (last done 2026-11-23, not yet due, skipped).",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-11-30",
     "dateDisplay": "2026/11/30",
     "tag": "每日掃描 · §1b-2交叉複查 · events週檢",
