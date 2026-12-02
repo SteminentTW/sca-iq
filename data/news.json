@@ -1,5 +1,39 @@
 [
   {
+    "id": "annji-aj201-roma-kd-ph3-2026-12",
+    "date": "2026-12-02",
+    "dateDisplay": "2026/12",
+    "level": "info",
+    "tag": "鄰域 polyQ · 競品試驗登錄",
+    "body": "<b>台灣安基生技 AJ201（rosolutamide）Ph3 樞紐試驗「ROMA-KD」正式於 ClinicalTrials.gov 登錄</b>（NCT07968662，2026/12/02；全球多中心、隨機雙盲安慰劑對照，估計收案約 200 名 SBMA 病人，尚未開始收案）。公司已於 2026/10/05 透過 PR Newswire 一手新聞稿公告啟動此試驗，並揭露 AJ201 另有代號 JM17、已取得美國孤兒藥/快速通道及歐盟孤兒藥資格。",
+    "note": "→ AJ201 目前臨床僅在 SBMA（甘迺迪症），屬鄰域 polyQ、非直接 SCA 競品；FDA 孤兒藥資格另涵蓋 HD 與 SCA，為潛在跨適應症觀察對象。詳見 competitors.json／trials.json／companies.json 更新。",
+    "links": [
+      {
+        "label": "ROMA-KD 試驗登錄 ↗ NCT07968662",
+        "url": "https://clinicaltrials.gov/study/NCT07968662"
+      },
+      {
+        "label": "公司新聞稿 ↗ PR Newswire 2026/10/05",
+        "url": "https://www.prnewswire.com/news-releases/annji-pharmaceutical-advances-aj201-into-pivotal-phase-3-roma-kd-trial-for-spinal-and-bulbar-muscular-atrophy-sbma-302897931.html"
+      }
+    ],
+    "en": {
+      "tag": "Adjacent polyQ · competitor trial registration",
+      "body": "<b>Taiwan's AnnJi Pharmaceutical formally registered the pivotal Phase 3 trial \"ROMA-KD\" for AJ201 (rosolutamide) on ClinicalTrials.gov</b> (NCT07968662, 2026/12/02; global, multicentre, randomised, double-blind, placebo-controlled; estimated enrolment ~200 SBMA patients; not yet recruiting). The company had already announced the trial's launch via a primary PR Newswire release on 2026/10/05, disclosing that AJ201 also carries the code JM17 and holds US orphan/Fast Track and EU orphan designations.",
+      "note": "→ AJ201's clinical work remains confined to SBMA (Kennedy's disease), an adjacent polyQ indication rather than a direct SCA competitor; its FDA orphan designation also covers HD and SCA, making it worth watching for a potential cross-indication move. See the updated entries in competitors.json, trials.json and companies.json.",
+      "links": [
+        {
+          "label": "ROMA-KD trial registration ↗ NCT07968662",
+          "url": "https://clinicaltrials.gov/study/NCT07968662"
+        },
+        {
+          "label": "Company press release ↗ PR Newswire 2026/10/05",
+          "url": "https://www.prnewswire.com/news-releases/annji-pharmaceutical-advances-aj201-into-pivotal-phase-3-roma-kd-trial-for-spinal-and-bulbar-muscular-atrophy-sbma-302897931.html"
+        }
+      ]
+    }
+  },
+  {
     "id": "larimar-nomlabofusp-bla-complete-2026-11",
     "date": "2026-11-09",
     "dateDisplay": "2026/11",
@@ -126,40 +160,6 @@
         {
           "label": "Acquisition announcement ↗ BioSpace 2026/10/05",
           "url": "https://www.biospace.com/press-releases/shionogi-continues-rare-disease-expansion-with-planned-acquisition-of-intrabio-inc"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ptc-astellas-setbacks-2026-10-04",
-    "date": "2026-10-04",
-    "dateDisplay": "2026/10",
-    "level": "win",
-    "tag": "競品受挫 · 補收既有結果",
-    "body": "主動發現廣掃比對既有競品資料庫時，查得<b>兩項此前未收錄於平台之競品受挫事實</b>：① PTC Therapeutics樞紐試驗<b>MOVE-FA（NCT04577352，vatiquinone／PTC743）主要指標於mITT／ITT分析集均未達統計顯著</b>（p=0.144／0.0984），與2025/08之FDA CRL結論一致，公司另稱完成者子集與延伸數據正面但非預設主要分析；② Astellas Gene Therapies之FRDA心肌病變基因療法<b>ASP2016 Ph1b試驗（NCT06483802）已於2025/11以企業決策撤回、實收0人</b>。",
-    "note": "→ 兩者皆非近7天內新事件，為本次廣掃比對既有trials.json時發現之資料缺漏補收，詳見trials.json與results.json新增筆目。",
-    "links": [
-      {
-        "label": "MOVE-FA結果 ↗ CT.gov",
-        "url": "https://clinicaltrials.gov/study/NCT04577352?tab=results"
-      },
-      {
-        "label": "ASP2016登錄（撤回）↗ CT.gov",
-        "url": "https://clinicaltrials.gov/study/NCT06483802"
-      }
-    ],
-    "en": {
-      "tag": "Competitor setbacks · backfilled existing results",
-      "body": "A broad discovery scan comparing against the existing competitor database surfaced <b>two competitor setbacks not previously recorded on the platform</b>: (1) PTC Therapeutics' pivotal <b>MOVE-FA trial (NCT04577352, vatiquinone/PTC743) did not reach statistical significance on its primary endpoint in either the mITT or ITT analysis set</b> (p=0.144 / 0.0984), consistent with the 2025/08 FDA CRL; the company separately cites a positive completers subset and extension data, neither of which was the pre-specified primary analysis. (2) Astellas Gene Therapies' FA-cardiomyopathy gene therapy <b>ASP2016 Ph1b trial (NCT06483802) was withdrawn by corporate decision in 2025/11, with 0 patients ever enrolled</b>.",
-      "note": "→ Neither event occurred within the past 7 days; both were backfilled after today's broad scan found gaps against the existing trials.json. See the new entries in trials.json and results.json for detail.",
-      "links": [
-        {
-          "label": "MOVE-FA results ↗ CT.gov",
-          "url": "https://clinicaltrials.gov/study/NCT04577352?tab=results"
-        },
-        {
-          "label": "ASP2016 registry (withdrawn) ↗ CT.gov",
-          "url": "https://clinicaltrials.gov/study/NCT06483802"
         }
       ]
     }

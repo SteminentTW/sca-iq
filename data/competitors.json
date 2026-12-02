@@ -653,8 +653,8 @@
     "asset": "AJ201（rosolutamide）",
     "mechanism": "小分子<br>降解突變雄性素受體<br>活化 Nrf1/Nrf2",
     "indication": "SBMA（甘迺迪症）<br><b>孤兒藥資格另含 HD、SCA</b>",
-    "phase": "Ph1b/2a 完成→已送件 FDA Ph3 樞紐試驗 IND",
-    "status": "<b style=\"color:#ffce7a\">台灣本土 polyQ 業者</b>。Ph1b/2a（25 人、12 週、隨機安慰劑對照）耐受良好並見身體活動改善；已獲 FDA 快速通道。<b>2026/09/03 公告已正式向美國 FDA 提出全球 Ph3 樞紐試驗 IND 申請</b>，規劃收案約 200 人，實際執行時程配合未來國際授權夥伴策略調整；依 IND 審查機制，若 FDA 於標準 30 天審查期間未要求補充資料，最快 2026 Q4 可啟動美國臨床三期。已授權 Avenue Therapeutics 於美國開發與商業化。<b>FDA 孤兒藥資格涵蓋 SBMA、亨丁頓舞蹈症與 SCA</b>，惟目前臨床僅在 SBMA。⚠️ 本筆 IND 送件僅見台灣財經媒體報導（工商時報／經濟日報／鉅亨網轉載安基公告），未查得公司官網或 PR Newswire 等一手英文新聞稿佐證。",
+    "phase": "Ph3 樞紐試驗 ROMA-KD 已登錄（未開始收案）",
+    "status": "<b style=\"color:#ffce7a\">台灣本土 polyQ 業者</b>。Ph1b/2a（25 人、12 週、隨機安慰劑對照）耐受良好並見身體活動改善；已獲 FDA 快速通道。<b>2026/09/03 公告已正式向美國 FDA 提出全球 Ph3 樞紐試驗 IND 申請</b>，規劃收案約 200 人；<b>2026/10/05 PR Newswire 一手新聞稿正式公告啟動 Ph3 樞紐試驗「ROMA-KD」</b>（全球多中心、隨機雙盲安慰劑對照，估計收案約 200 人，美國為重點地區），並揭露 AJ201 另有代號 JM17、已取得美國孤兒藥與快速通道資格及歐盟孤兒藥資格；<b>2026/12/02 該試驗已於 ClinicalTrials.gov 正式登錄</b>（NCT07968662，52 週隨機雙盲安慰劑對照＋52 週開放標籤延伸，預估收案 200 人，狀態 NOT_YET_RECRUITING，估計 2027/02 起始、2029/03 主要完成）。已授權 Avenue Therapeutics 於美國開發與商業化；PR Newswire 新聞稿未提及 Avenue 授權現狀，此部分維持既有記錄不變。<b>FDA 孤兒藥資格涵蓋 SBMA、亨丁頓舞蹈症與 SCA</b>，惟目前臨床僅在 SBMA。",
     "threatLabel": "低(鄰域·台灣)",
     "links": [
       {
@@ -666,6 +666,14 @@
         "url": "https://www.ctee.com.tw/news/20260903701673-430504"
       },
       {
+        "label": "ROMA-KD Ph3 啟動公告 ↗ PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/annji-pharmaceutical-advances-aj201-into-pivotal-phase-3-roma-kd-trial-for-spinal-and-bulbar-muscular-atrophy-sbma-302897931.html"
+      },
+      {
+        "label": "ROMA-KD Ph3 登錄 ↗ NCT07968662",
+        "url": "https://clinicaltrials.gov/study/NCT07968662"
+      },
+      {
         "label": "Avenue 授權 ↗",
         "url": "https://ir.avenuetx.com/news-events/press-releases/detail/65/avenue-therapeutics-enters-into-a-transformational-license"
       }
@@ -675,8 +683,8 @@
       "asset": "AJ201 (rosolutamide)",
       "mechanism": "Small molecule<br>degrades mutant androgen receptor<br>activates Nrf1/Nrf2",
       "indication": "SBMA (Kennedy's disease)<br><b>orphan designation also covers HD and SCA</b>",
-      "phase": "Ph1b/2a done → Ph3 pivotal IND filed with FDA",
-      "status": "<b style=\"color:#ffce7a\">A Taiwan-based polyQ player.</b> The Ph1b/2a (25 patients, 12 weeks, randomised placebo-controlled) was well tolerated with signs of improved physical activity; FDA Fast Track granted. <b>A 2026/09/03 disclosure states an IND application for a global pivotal Phase 3 was formally submitted to the FDA</b>, planning to enrol around 200 patients globally, with actual execution to be adjusted alongside future international licensing strategy; under standard IND review, if the FDA requests no additional information within its 30-day window, the US Phase 3 could start as early as Q4 2026. US development and commercialisation are licensed to Avenue Therapeutics. <b>FDA orphan designation covers SBMA, Huntington's disease and SCA</b>, though clinical work to date is in SBMA only. ⚠️ This IND filing is reported only by Taiwanese financial media (Commercial Times / Economic Daily News / Anue, relaying AnnJi's own disclosure); no corroborating primary English-language press release (company site, PR Newswire) was found.",
+      "phase": "Ph3 pivotal trial ROMA-KD registered (not yet recruiting)",
+      "status": "<b style=\"color:#ffce7a\">A Taiwan-based polyQ player.</b> The Ph1b/2a (25 patients, 12 weeks, randomised placebo-controlled) was well tolerated with signs of improved physical activity; FDA Fast Track granted. <b>A 2026/09/03 disclosure states an IND application for a global pivotal Phase 3 was formally submitted to the FDA</b>, planning to enrol around 200 patients globally; <b>a 2026/10/05 PR Newswire release formally announced the pivotal Phase 3 trial \"ROMA-KD\"</b> (global, multicentre, randomised, double-blind, placebo-controlled; ~200 patients planned, US a key region), disclosing AJ201 also carries the code JM17 and holds US orphan/Fast Track and EU orphan designations; <b>on 2026/12/02 the trial was formally registered on ClinicalTrials.gov</b> (NCT07968662, a 52-week randomised double-blind placebo-controlled study plus a 52-week open-label extension, estimated enrolment 200, status NOT_YET_RECRUITING, estimated start 2027/02 and primary completion 2029/03). US development and commercialisation are licensed to Avenue Therapeutics; the PR Newswire release does not address Avenue's licensing status, so this is kept unchanged. <b>FDA orphan designation covers SBMA, Huntington's disease and SCA</b>, though clinical work to date is in SBMA only.",
       "threatLabel": "Low (adjacent, Taiwan)",
       "links": [
         {
@@ -686,6 +694,14 @@
         {
           "label": "AJ201 Ph3 IND filed with FDA ↗",
           "url": "https://www.ctee.com.tw/news/20260903701673-430504"
+        },
+        {
+          "label": "ROMA-KD Ph3 launch announcement ↗ PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/annji-pharmaceutical-advances-aj201-into-pivotal-phase-3-roma-kd-trial-for-spinal-and-bulbar-muscular-atrophy-sbma-302897931.html"
+        },
+        {
+          "label": "ROMA-KD Ph3 registration ↗ NCT07968662",
+          "url": "https://clinicaltrials.gov/study/NCT07968662"
         },
         {
           "label": "Avenue licence ↗",

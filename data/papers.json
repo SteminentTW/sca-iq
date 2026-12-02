@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43120077",
+    "date": "2026-12-02",
+    "dateDisplay": "2026/12/02",
+    "title": "RNA sequencing analysis of the transgenic Q69 SCA3 mouse model.",
+    "journal": "Sci Data · Esteves F、Moreira-Gomes T、…、Nóbrega C",
+    "tag": "SCA3 · 動物模型資料集",
+    "note": "→ <b>資料集論文，非療效研究</b>：公開 Q69 SCA3 轉基因小鼠模型之 RNA 定序資料，供後續轉錄體與機制研究使用，本身不含療效或候選藥物數據。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120077/",
+    "urlLabel": "論文 ↗ PubMed 43120077",
+    "en": {
+      "tag": "SCA3 · animal model dataset",
+      "journal": "Sci Data · Esteves F, Moreira-Gomes T, …, Nóbrega C",
+      "note": "→ <b>A dataset paper, not an efficacy study</b>: releases RNA-sequencing data from the transgenic Q69 SCA3 mouse model for downstream transcriptomic and mechanistic research; it contains no efficacy or candidate-drug data itself.",
+      "urlLabel": "Paper ↗ PubMed 43120077"
+    }
+  },
+  {
     "id": "pubmed:43108652",
     "date": "2026-11-29",
     "dateDisplay": "2026/11/29",

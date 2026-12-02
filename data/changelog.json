@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-02",
+    "dateDisplay": "2026/12/02",
+    "tag": "每日掃描 · 2天缺口回補 · 新增競品試驗",
+    "level": "info",
+    "body": "上次真正發布為2026-11-30，缺口2天（2026-12-01未掃描），在手冊3天補跑上限內，本次回補：<b>PubMed</b>查詢改用reldate=4（涵蓋11/29–12/02）、<b>ClinicalTrials.gov</b>五組適應症與廣掃均以sort=LastUpdatePostDate:desc逐筆檢視至11/30–12/02之更新區段，確保12/01當天無漏掃。§1b-2已知資產點名查核（上次2026-11-29執行，週期未到）與events.json週檢（上次2026-11-30，週期未到）、patents.json/exclusivity.json月檢（上次2026-11-23，週期未到）本次均非必跑，判斷依每項各自排程跳過。<b>CT.gov</b>五組適應症＋廣掃＋SCA1/2/3/6/7亞型／Machado-Joseph／ATXN1-3/7查詢：近期更新中唯一新增競品試驗為<b>安基生技AJ201（rosolutamide）Ph3樞紐試驗「ROMA-KD」（NCT07968662）</b>，2026/12/02首次登錄，52週隨機雙盲安慰劑對照＋52週開放標籤延伸，估計收案200人，尚未開始收案；已更新trials.json、competitors.json（annji卡片）、companies.json、news.json共4處。另查得公司已於2026/10/05透過PR Newswire一手新聞稿公告此試驗啟動並揭露AJ201另有代號JM17及美國孤兒藥/快速通道、歐盟孤兒藥資格，已補入companies.json與competitors.json連結與內文；該新聞稿未提及Avenue Therapeutics授權現狀，既有爭議記錄維持不動、不臆測。其餘命中（如NCT07778836 Larimar nomlabofusp、NCT07336446前列腺癌誤命中）均已在檔或依SBMA同義詞擴展排除準則排除。<b>PubMed</b>reldate=4命中1篇新增：<b>pubmed:43120077</b>（SCA3轉基因Q69小鼠模型RNA定序資料集論文，Scientific Data），屬資料集論文非療效研究。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2）：均無12/01–12/02期間可查證之新進展；另查得Ataxia UK頁面聲稱VO659倫敦站點已於\"2026年11月\"完成收案，惟查核CT.gov登錄原始資料（NCT05822908，最後更新2026-08-19）仍顯示倫敦站點為RECRUITING，與該二手來源矛盾，依不可查證／不採信二手未經官方登錄佐證之原則本次不收錄、維持現有記錄。",
+    "link": {
+      "label": "詳見 試驗雷達 ↗",
+      "tab": "si",
+      "anchor": "trialradar"
+    },
+    "en": {
+      "tag": "Daily scan · 2-day gap backfilled · new competitor trial",
+      "body": "Last genuine publish was 2026-11-30, a 2-day gap (2026-12-01 was never scanned), within the manual's 3-day backfill cap. This round backfilled by using PubMed reldate=4 (covering 11/29–12/02) and checking ClinicalTrials.gov's five condition queries plus the broad sweep (sort=LastUpdatePostDate:desc) across the full 11/30–12/02 update window, so nothing from 12/01 was missed. The §1b-2 named-asset roll-call (last run 2026-11-29, not yet due), the events.json weekly check (last 2026-11-30, not yet due) and the patents.json/exclusivity.json monthly check (last 2026-11-23, not yet due) were all skipped this round per their own schedules. <b>ClinicalTrials.gov</b> (five conditions + broad sweep + SCA1/2/3/6/7 subtype/Machado-Joseph/ATXN1-3/7 queries): the only new competitor trial among recent updates was <b>AnnJi Pharmaceutical's AJ201 (rosolutamide) pivotal Phase 3 trial \"ROMA-KD\" (NCT07968662)</b>, first registered 2026/12/02 — a 52-week randomised double-blind placebo-controlled study plus a 52-week open-label extension, estimated enrolment 200, not yet recruiting; updated across trials.json, competitors.json (the AnnJi card), companies.json and news.json (4 files). Also found that the company had already announced this trial's launch via a primary PR Newswire release on 2026/10/05, which disclosed AJ201 also carries the code JM17 and holds US orphan/Fast Track and EU orphan designations — added to companies.json and competitors.json links and text; that release does not address Avenue Therapeutics' licensing status, so the existing dispute record was left unchanged without speculation. Other hits (e.g. NCT07778836 Larimar nomlabofusp, NCT07336446 a prostate-cancer false match) were already on file or excluded per the SBMA synonym-expansion rule. <b>PubMed</b> reldate=4: 1 new paper, <b>pubmed:43120077</b> (an RNA-sequencing dataset paper on the transgenic Q69 SCA3 mouse model, Scientific Data) — a dataset paper, not an efficacy study. A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2) found no verifiable development within 12/01–12/02; separately, an Ataxia UK page claimed VO659's London site \"completed recruitment as of November 2026,\" but checking the primary ClinicalTrials.gov record (NCT05822908, last updated 2026-08-19) still shows the London site as RECRUITING, contradicting that secondary source — per the no-speculation/primary-source rule, this was not recorded and the existing record stands.",
+      "linkLabel": "See Trial Radar →"
+    }
+  },
+  {
     "date": "2026-11-30",
     "dateDisplay": "2026/11/30",
     "tag": "每日掃描 · §1b-2交叉複查 · events週檢",
