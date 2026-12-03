@@ -1,5 +1,24 @@
 [
   {
+    "id": "pubmed:43117654",
+    "date": "2026-12-01",
+    "dateDisplay": "2026/12/01",
+    "title": "Long-Term Durability of Omaveloxolone Treatment Effect in Friedreich Ataxia: Propensity Score Matching with Natural History Patients Up to 5 Years.",
+    "journal": "Neurol Ther · Lynch DR、…、Folschweiller N（含 Biogen 員工作者）",
+    "tag": "Friedreich's ataxia · omaveloxolone 長期療效 · 外部對照",
+    "note": "→ <b>事後（post hoc）傾向分數配對分析，非隨機對照</b>：MOXIe 開放標籤延伸研究對比 FACOMS 自然史世代。合併族群第 4 年 mFARS 平均變化 4.2 vs 7.8（差 -3.6，名目 p<0.01；該時點治療組 111 人、對照 45 人）；安慰劑轉治療次族群未達統計顯著。研究含 Biogen 員工作者。",
+    "company": "biogen-omav",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117654/",
+    "urlLabel": "論文 ↗ PubMed 43117654",
+    "en": {
+      "tag": "Friedreich's ataxia · omaveloxolone long-term effect · external control",
+      "journal": "Neurol Ther · Lynch DR, …, Folschweiller N (authors include Biogen employees)",
+      "note": "→ <b>A post hoc propensity score-matched analysis, not a randomised comparison</b>: MOXIe open-label extension versus the FACOMS natural history cohort. In the pooled population, mean mFARS change at Year 4 was 4.2 vs 7.8 (difference -3.6, nominal p<0.01; 111 treated and 45 controls at that time point); the placebo-to-omaveloxolone subgroup did not reach statistical significance. Authors include Biogen employees.",
+      "urlLabel": "Paper ↗ PubMed 43117654"
+    }
+  },
+  {
     "id": "pubmed:43120077",
     "date": "2026-12-02",
     "dateDisplay": "2026/12/02",
