@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43134430",
+    "date": "2026-11-24",
+    "dateDisplay": "2026/11/24",
+    "title": "Investigating the necessity of neuronal and oligodendroglial mutant ATXN3 expression for Spinocerebellar ataxia type 3 phenotypes.",
+    "journal": "bioRxiv 預印本 doi:10.64898/2026.11.23.768600 · Putka AF、…、McLoughlin HS",
+    "tag": "SCA3 · 寡突膠細胞 · 小鼠機轉（預印本）",
+    "note": "→ <b>預印本、未經同儕審查，小鼠研究</b>：條件式基因剔入 SCA3 小鼠中，僅在神經元或僅在寡突膠細胞／許旺細胞關閉突變 Atxn3，運動功能改善有限；同時涵蓋寡突膠細胞與神經嵴衍生細胞時，總活動量部分回復、平衡木通過時間完全回復。摘要未列樣本數與統計值。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134430/",
+    "urlLabel": "論文 ↗ PubMed 43134430",
+    "en": {
+      "tag": "SCA3 · oligodendrocytes · mouse mechanism (preprint)",
+      "journal": "bioRxiv preprint, doi:10.64898/2026.11.23.768600 · Putka AF, …, McLoughlin HS",
+      "note": "→ <b>Preprint, not peer reviewed; mouse study</b>: in a conditional knock-in SCA3 mouse, silencing mutant Atxn3 only in neurons or only in oligodendrocytes/Schwann cells gave limited motor rescue; targeting oligodendrocytes together with neural crest-derived cells partly restored total locomotion and fully restored balance-beam traversal time. The abstract reports no sample sizes or statistics.",
+      "urlLabel": "Paper ↗ PubMed 43134430"
+    }
+  },
+  {
     "id": "pubmed:43117654",
     "date": "2026-12-01",
     "dateDisplay": "2026/12/01",
