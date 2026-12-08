@@ -1,5 +1,59 @@
 [
   {
+    "id": "pubmed:43145658",
+    "date": "2026-12-07",
+    "dateDisplay": "2026/12/07",
+    "title": "The Effects of Rapamycin on Neurodegenerative Diseases.",
+    "journal": "CNS Neurosci Ther · Har-Even M、Shlobin NA、…、Pick CG",
+    "tag": "SCA／Friedreich's ataxia · rapamycin機轉綜述",
+    "note": "→ <b>綜述，非原創研究／非臨床試驗</b>：盤點rapamycin（mTOR抑制劑）跨多種神經退化疾病之神經保護機轉，文中提及rapamycin可增強自噬清除突變蛋白之作用於小腦共濟失調（SCA），並於Friedreich's ataxia模型中恢復抗氧化能力與線粒體完整性；文中未提出任何已進入SCA臨床階段之rapamycin相關藥物或試驗數據，亦指出全身性免疫抑制等副作用限制臨床應用。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145658/",
+    "urlLabel": "論文 ↗ PubMed 43145658",
+    "en": {
+      "tag": "SCA / Friedreich's ataxia · rapamycin mechanism review",
+      "journal": "CNS Neurosci Ther · Har-Even M, Shlobin NA, …, Pick CG",
+      "note": "→ <b>A review, not original research or a clinical trial</b>: surveys the neuroprotective mechanisms of rapamycin (an mTOR inhibitor) across several neurodegenerative diseases; it notes that rapamycin enhances autophagic clearance of toxic aggregates in spinocerebellar ataxias and restores antioxidant capacity and mitochondrial integrity in Friedreich's ataxia models. The review proposes no rapamycin-related drug or trial data at the SCA clinical stage, and also flags systemic immunosuppression and other side effects as limits on clinical use.",
+      "urlLabel": "Paper ↗ PubMed 43145658"
+    }
+  },
+  {
+    "id": "pubmed:43145233",
+    "date": "2026-12-07",
+    "dateDisplay": "2026/12/07",
+    "title": "Multidimensional Evaluation of the Effect of Repetitive Transcranial Magnetic Stimulation in the Treatment of Spinocerebellar Ataxia Type 2: A Case Report.",
+    "journal": "Cerebellum (London, England)",
+    "tag": "SCA2 · rTMS 病例報告",
+    "note": "→ <b>單一病例報告（n=1），非對照試驗</b>：以多維評估追蹤一名SCA2病人接受重複經顱磁刺激（rTMS，屬神經刺激裝置，非藥物／生物製劑療法）後之臨床與功能變化；單病例結果不可外推至族群層級。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145233/",
+    "urlLabel": "論文 ↗ PubMed 43145233",
+    "en": {
+      "tag": "SCA2 · rTMS case report",
+      "journal": "Cerebellum (London, England)",
+      "note": "→ <b>A single case report (n=1), not a controlled trial</b>: tracks clinical and functional changes in one SCA2 patient following repetitive transcranial magnetic stimulation (rTMS, a neurostimulation device modality, not a drug/biologic therapy); a single-patient result cannot be extrapolated to the population level.",
+      "urlLabel": "Paper ↗ PubMed 43145233"
+    }
+  },
+  {
+    "id": "pubmed:42933610",
+    "date": "2026-12",
+    "dateDisplay": "2026/12",
+    "title": "Structural and biochemical characterization of disease-associated mutations in the human mitochondrial processing peptidase α-subunit.",
+    "journal": "J Struct Biol · Simons DM、Qin S、…、Trempe JF",
+    "tag": "SCAR2 · PMPCA 結構機轉",
+    "note": "→ <b>基礎結構生物學研究，非療效數據</b>：以生化與結構方法分析5個PMPCA致病變異體（S96L、R185W、R268W、A377T、G515R）——PMPCA變異會造成粒線體加工肽酶缺陷，已知可導致隱性小腦共濟失調第2型（SCAR2）等粒線體疾病。研究闡明蛋白穩定性、雙體化與受質辨識受損之分子機轉，未提出任何候選治療或臨床數據。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42933610/",
+    "urlLabel": "論文 ↗ PubMed 42933610",
+    "en": {
+      "tag": "SCAR2 · PMPCA structural mechanism",
+      "journal": "J Struct Biol · Simons DM, Qin S, …, Trempe JF",
+      "note": "→ <b>Basic structural biology, not efficacy data</b>: uses biochemical and structural methods to characterise five disease-associated PMPCA variants (S96L, R185W, R268W, A377T, G515R) — PMPCA mutations impair the mitochondrial processing peptidase and are known to cause mitochondrial disorders including autosomal-recessive spinocerebellar ataxia type 2 (SCAR2). The work clarifies the molecular mechanisms behind impaired protein stability, dimerisation and substrate recognition, and proposes no candidate therapy or clinical data.",
+      "urlLabel": "Paper ↗ PubMed 42933610"
+    }
+  },
+  {
     "id": "pubmed:43134430",
     "date": "2026-11-24",
     "dateDisplay": "2026/11/24",
@@ -69,7 +123,8 @@
       "tag": "SCA4 gene · cross-disease genetics",
       "journal": "J Hum Genet · Zussa ZN, …, Williams KL, Henden L (Macquarie University and others, Australia; Project MinE ALS consortium)",
       "note": "→ <b>A genetics study, not an efficacy trial</b>: a GGC repeat expansion in ZFHX3 causes SCA4; this study tested whether the same repeat is also associated with ALS. Across 5785 ALS cases and 7982 controls, <b>no significant association was found between ZFHX3 expansions and ALS risk</b>; a nominal association between longer alleles and later onset did not survive Bonferroni correction. The study established the diversity of repeat motif composition, supporting consideration of motif composition alongside length when evaluating neurodegenerative disease risk. Disclosures: some authors report consultancy or research relationships with Biogen, Celosia Therapeutics, Eli Lilly and AstraZeneca.",
-      "urlLabel": "Paper ↗ PubMed 42736322"    }
+      "urlLabel": "Paper ↗ PubMed 42736322"
+    }
   },
   {
     "id": "pubmed:43108652",
