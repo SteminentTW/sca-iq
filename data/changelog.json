@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "dateDisplay": "2026/12/09",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-08，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，pageSize=40）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，pageSize=50）：逐筆比對既有試驗清單，近期更新且不在清單內者均為已知排除類型——純自然史/觀察登記、復健/遠端訓練與數位監測、裝置型腦深層刺激／經顱刺激（非藥物/生物製劑/細胞/基因/RNA範疇）、Biogen omaveloxolone既核准藥物之上市後子研究，以及SBMA同義詞擴展誤觸之前列腺癌雄性素受體試驗，逐筆核對後均不符收錄準則，<b>本次CT.gov無新增競品試驗</b>。<b>§1b-2已知資產點名查核</b>（上次2026-11-30執行，已逾一週，本次按週期重跑全部20項藥名查詢）：命中之非既有登錄筆目逐一核實後<b>全數排除</b>——均為同名/同代號用於未追蹤適應症（如B型肝炎、卵巢早衰、腦梗塞、腰椎退化性疼痛、不孕症、骨髓增生異常症候群、心衰竭、骨壞死、子癲前症、難治性高血壓、多發性骨髓瘤、過敏反應、第2型糖尿病、ADHD、腎上腺白質退化症、神經疾患健康受試者、藥物誘發運動障礙、叢發性頭痛、阿茲海默症、肌萎縮性脊髓側索硬化症）之無關試驗，<b>無缺漏需補</b>。<b>PubMed</b>近7天（reldate=7）查詢命中3篇，其中2篇（pubmed:43145233、pubmed:42687380）已收錄；餘1篇（GAA-FGF14共濟失調GeneReviews章節）為例行改版、內容日期仍為1993年，非真正新資料，不予收錄。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead ARO-ATXN2、Biogen BIIB132）：查得內容均為既有已收錄事實，<b>無近7天內新增可查證進展</b>。<b>events.json週檢</b>（上次2026-12-02，已滿一週）：查核ICAR 2026摘要集公開現況，尚未見官方公開發布，既有5筆會議資料仍為最新狀態，本次無需更動。<b>patents.json／exclusivity.json月檢</b>（上次2026-11-28，未滿一月）：本次略過。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-08, a 0-day gap, normal daily cadence, no backfill needed. <b>ClinicalTrials.gov</b>: five condition queries (sort=LastUpdatePostDate:desc, pageSize=40) + broad discovery sweep (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, pageSize=50): checked against the existing trial list, recently-updated hits not on file were all previously-confirmed exclusion types — pure natural-history/registry studies, rehab/tele-training and digital-monitoring studies, device-based deep-brain-stimulation/transcranial-stimulation studies (outside drug/biologic/cell/gene/RNA scope), post-marketing sub-studies of Biogen's already-approved omaveloxolone, and prostate-cancer androgen-receptor trials mismatched via the SBMA synonym expansion — none met the inclusion criteria after review, so <b>no new competitor trial this cycle</b>. The <b>§1b-2 named-asset roll-call</b> (last run 2026-11-30, over a week overdue; all 20 drug-name queries re-run on schedule): non-listed hits were all checked and <b>excluded</b> — unrelated trials of the same name/code in untracked indications (hepatitis B, premature ovarian failure, cerebral infarction, lumbar discogenic pain, infertility, myelodysplastic syndromes, heart failure, osteonecrosis, preeclampsia, refractory hypertension, multiple myeloma, hypersensitivity, type 2 diabetes, ADHD, adrenoleukodystrophy, healthy-volunteer neurological studies, medication-induced dyskinesia, cluster headache, Alzheimer's disease, ALS) — <b>no gap to fill</b>. <b>PubMed</b>, last 7 days (reldate=7): 3 hits, 2 (pubmed:43145233, pubmed:42687380) already on file; the remaining 1 (a GeneReviews chapter on GAA-FGF14-related ataxia) is a routine revision still dated 1993, not genuinely new data, so not added. A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead ARO-ATXN2, Biogen BIIB132) found only facts already on file — <b>no new verifiable development within the past 7 days</b>. The <b>events.json weekly check</b> (last 2026-12-02, now a week old): checked for a public ICAR 2026 abstract release, none found yet; the existing 5 conference entries remain current, no changes needed this cycle. The <b>patents.json / exclusivity.json monthly check</b> (last 2026-11-28, under a month old) was skipped this cycle."
+    }
+  },
+  {
     "date": "2026-12-08",
     "dateDisplay": "2026/12/08",
     "tag": "每日掃描",
