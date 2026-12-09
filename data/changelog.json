@@ -2,6 +2,23 @@
   {
     "date": "2026-12-09",
     "dateDisplay": "2026/12/09",
+    "tag": "同日複查",
+    "level": "info",
+    "body": "本機同日複查：PubMed 近3天補收<b>3篇SCA3／SCA2非治療性研究</b>（SCA3血清代謝體學、SCA3存活預測與神經影像、SCA2 EEG網絡），均僅依標題收錄；CT.gov 前12筆更新無新增療法型試驗。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Same-day recheck",
+      "body": "Local same-day recheck: added <b>3 non-therapeutic SCA3/SCA2 papers</b> from the last 3 days of PubMed (SCA3 serum metabolomics, SCA3 survival prediction and neuroimaging, SCA2 EEG networks), logged from titles only; the 12 most recently updated CT.gov records held no new therapy trials.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "dateDisplay": "2026/12/09",
     "tag": "每日掃描",
     "level": "info",
     "body": "上次真正發布為2026-12-08，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，pageSize=40）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，pageSize=50）：逐筆比對既有試驗清單，近期更新且不在清單內者均為已知排除類型——純自然史/觀察登記、復健/遠端訓練與數位監測、裝置型腦深層刺激／經顱刺激（非藥物/生物製劑/細胞/基因/RNA範疇）、Biogen omaveloxolone既核准藥物之上市後子研究，以及SBMA同義詞擴展誤觸之前列腺癌雄性素受體試驗，逐筆核對後均不符收錄準則，<b>本次CT.gov無新增競品試驗</b>。<b>§1b-2已知資產點名查核</b>（上次2026-11-30執行，已逾一週，本次按週期重跑全部20項藥名查詢）：命中之非既有登錄筆目逐一核實後<b>全數排除</b>——均為同名/同代號用於未追蹤適應症（如B型肝炎、卵巢早衰、腦梗塞、腰椎退化性疼痛、不孕症、骨髓增生異常症候群、心衰竭、骨壞死、子癲前症、難治性高血壓、多發性骨髓瘤、過敏反應、第2型糖尿病、ADHD、腎上腺白質退化症、神經疾患健康受試者、藥物誘發運動障礙、叢發性頭痛、阿茲海默症、肌萎縮性脊髓側索硬化症）之無關試驗，<b>無缺漏需補</b>。<b>PubMed</b>近7天（reldate=7）查詢命中3篇，其中2篇（pubmed:43145233、pubmed:42687380）已收錄；餘1篇（GAA-FGF14共濟失調GeneReviews章節）為例行改版、內容日期仍為1993年，非真正新資料，不予收錄。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead ARO-ATXN2、Biogen BIIB132）：查得內容均為既有已收錄事實，<b>無近7天內新增可查證進展</b>。<b>events.json週檢</b>（上次2026-12-02，已滿一週）：查核ICAR 2026摘要集公開現況，尚未見官方公開發布，既有5筆會議資料仍為最新狀態，本次無需更動。<b>patents.json／exclusivity.json月檢</b>（上次2026-11-28，未滿一月）：本次略過。",

@@ -1,5 +1,59 @@
 [
   {
+    "id": "pubmed:43154833",
+    "date": "2026-12-08",
+    "dateDisplay": "2026/12/08",
+    "title": "Serum Metabolomic Alterations in Spinocerebellar Ataxia Type 3: Discovery and Targeted Validation.",
+    "journal": "Mov Disord",
+    "tag": "SCA3 · 血清代謝體學生物標記",
+    "note": "→ 依標題：SCA3血清代謝體學之探索與標靶驗證研究（生物標記方向）；僅依標題與期刊資訊收錄，未逐篇核對結果數字。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154833/",
+    "urlLabel": "論文 ↗ PubMed 43154833",
+    "en": {
+      "tag": "SCA3 · serum metabolomic biomarkers",
+      "journal": "Mov Disord",
+      "note": "→ Per title: a discovery and targeted-validation study of serum metabolomic changes in SCA3 (biomarker direction); logged from title and journal metadata only, result figures not individually verified.",
+      "urlLabel": "Paper ↗ PubMed 43154833"
+    }
+  },
+  {
+    "id": "pubmed:43148258",
+    "date": "2026-12-04",
+    "dateDisplay": "2026/12/04",
+    "title": "Individualized survival prediction and neuroimaging correlates in spinocerebellar ataxia type 3.",
+    "journal": "Parkinsonism Relat Disord",
+    "tag": "SCA3 · 存活預測／神經影像",
+    "note": "→ 依標題：SCA3個人化存活預測模型與神經影像相關性研究（自然史／預後方向）；僅依標題與期刊資訊收錄，未逐篇核對結果數字。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148258/",
+    "urlLabel": "論文 ↗ PubMed 43148258",
+    "en": {
+      "tag": "SCA3 · survival prediction / neuroimaging",
+      "journal": "Parkinsonism Relat Disord",
+      "note": "→ Per title: individualized survival prediction and neuroimaging correlates in SCA3 (natural history / prognosis direction); logged from title and journal metadata only, result figures not individually verified.",
+      "urlLabel": "Paper ↗ PubMed 43148258"
+    }
+  },
+  {
+    "id": "pubmed:43145218",
+    "date": "2026-12-07",
+    "dateDisplay": "2026/12/07",
+    "title": "EEG Network Reorganization in Spinocerebellar Ataxia Type 2: Insights into Cognitive-Affective Symptoms.",
+    "journal": "Cerebellum",
+    "tag": "SCA2 · EEG 網絡／認知情感症狀",
+    "note": "→ 依標題：SCA2 EEG網絡重組與認知情感症狀之關聯研究（非治療性研究）；僅依標題與期刊資訊收錄，未逐篇核對結果數字。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145218/",
+    "urlLabel": "論文 ↗ PubMed 43145218",
+    "en": {
+      "tag": "SCA2 · EEG network / cognitive-affective symptoms",
+      "journal": "Cerebellum",
+      "note": "→ Per title: EEG network reorganization in SCA2 and its link to cognitive-affective symptoms (non-therapeutic study); logged from title and journal metadata only, result figures not individually verified.",
+      "urlLabel": "Paper ↗ PubMed 43145218"
+    }
+  },
+  {
     "id": "pubmed:43145658",
     "date": "2026-12-07",
     "dateDisplay": "2026/12/07",
