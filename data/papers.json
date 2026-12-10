@@ -1,5 +1,24 @@
 [
   {
+    "id": "pubmed:43158996",
+    "date": "2026-12-09",
+    "dateDisplay": "2026/12/09",
+    "title": "Erythrocyte-Encapsulated Dexamethasone for Ataxia-Telangiectasia: A Systematic Review and Meta-analysis.",
+    "journal": "Cerebellum",
+    "tag": "A-T · eDSP(EryDex) 系統性回顧統合分析",
+    "note": "→ 聚焦 Quince Therapeutics eDSP（EryDex）單一藥物之統合分析：納入4項完成研究（5篇文獻），兩項三期試驗<b>均未達各自預設主要終點</b>；但在6-9歲、高劑量配對亞組（n=141）之<b>次要指標full ICARS</b>較安慰劑改善（平均差−4.03，95% CI −6.78至−1.29，p=0.004），嚴重不良事件發生率無差異。作者自述此效應估計<b>部分建立於亞組分析與次要指標</b>，臨床意義仍不確定，需更長期、充分檢力之試驗驗證。與本公司SCA3/SCA6無直接市場重疊，屬鄰近共濟失調領域（A-T）之客觀療效證據彙整，供SARA類量表方法學比較參考。",
+    "highlight": false,
+    "company": "quince",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158996/",
+    "urlLabel": "論文 ↗ PubMed 43158996",
+    "en": {
+      "tag": "A-T · eDSP (EryDex) systematic review/meta-analysis",
+      "journal": "Cerebellum",
+      "note": "→ A meta-analysis focused solely on Quince Therapeutics' eDSP (EryDex): across 4 completed studies (5 publications), <b>neither of the two Phase 3 trials met its own prespecified primary endpoint</b>; but in a matched high-dose subgroup of children aged 6-9 (n=141), the <b>secondary full-ICARS outcome</b> improved versus placebo (mean difference −4.03, 95% CI −6.78 to −1.29, p=0.004), with no difference in serious adverse events. The authors themselves note the effect estimate rests partly on a subgroup analysis and a secondary outcome, so clinical relevance remains uncertain pending longer, adequately powered trials. No direct market overlap with the company's SCA3/SCA6 programme; recorded as an objective efficacy-evidence synthesis in the adjacent ataxia (A-T) field, useful for SARA-type scale methodology comparison.",
+      "urlLabel": "Paper ↗ PubMed 43158996"
+    }
+  },
+  {
     "id": "pubmed:43154833",
     "date": "2026-12-08",
     "dateDisplay": "2026/12/08",

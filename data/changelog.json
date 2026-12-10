@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-10",
+    "dateDisplay": "2026/12/10",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-09，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，pageSize=40）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，pageSize=50）＋SCA1/2/3/6/7亞型／Machado-Joseph／polyglutamine ataxia查詢：近7天內（12/03–12/10）更新且不在既有57筆試驗清單內者，逐筆核對後均為已知排除類型（Mollii Suit數位復健裝置、遠距復健訓練、Biogen omaveloxolone上市後子研究、SBMA同義詞擴展誤觸之前列腺癌雄性素受體試驗）或已收錄之既有試驗（SGT-212、Nomlabofusp皮下注射三期、AJ201 Ph3「ROMA-KD」），<b>本次CT.gov無新增競品試驗</b>。<b>§1b-2已知資產點名查核</b>（上次2026-12-08執行全部20項，週期未到，本次不重跑）。<b>events.json週檢</b>（上次2026-12-09執行，未滿一週，本次不跑；另以WebSearch查核ICAR 2026摘要集現況，官方仍未公開發布，既有記錄不變）。<b>patents.json／exclusivity.json月檢</b>（週期未到，本次不跑）。<b>PubMed</b>近7天（reldate=7）命中6篇，其中3篇已收錄；新增<b>1篇</b>：<b>pubmed:43158996</b>——針對Quince Therapeutics eDSP（EryDex，鄰近A-T適應症）單一藥物之系統性回顧統合分析，兩項三期試驗均未達主要終點，惟高劑量亞組次要指標（full ICARS）顯示統計顯著改善（p=0.004，作者自述效應部分建立於亞組與次要指標，臨床意義仍不確定）。其餘2篇不予收錄：Alzheimer's &amp; Dementia期刊大會摘要合輯（非單篇研究）、GAA-FGF14共濟失調GeneReviews章節例行改版（內容日期仍為1993年，非新數據）。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead ARO-ATXN2）：查得內容均為既有已收錄事實（Biohaven NDA重新送件已獲FDA受理、PDUFA目標2027Q1；VO659倫敦站點已於11月完成收案；ARO-ATXN2收案中），<b>無近7天內新增可查證進展</b>。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-09 (0-day gap), a normal daily scan with no backfill needed. <b>CT.gov</b> five-condition queries plus active-discovery broad scan (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING) and subtype/gene-target queries: records updated in the last 7 days (12/03–12/10) not already in the existing 57-trial list were, after individual review, either known excluded categories (Mollii Suit digital rehab device, telerehabilitation training, Biogen omaveloxolone post-marketing sub-study, prostate-cancer androgen-receptor trials caught by the SBMA synonym expansion) or already-recorded trials (SGT-212, subcutaneous Nomlabofusp Phase 3, AJ201 Phase 3 \"ROMA-KD\"); <b>no new competitor trials this run</b>. <b>§1b-2 named-asset point-check</b> (last full 20-query run 2026-12-08, weekly cycle not yet due, skipped today). <b>events.json weekly check</b> (last run 2026-12-09, not yet due a week later, skipped; a WebSearch check of the ICAR 2026 abstract book found it still unpublished, existing records unchanged). <b>patents.json/exclusivity.json monthly check</b> (cycle not yet due, skipped). <b>PubMed</b> last 7 days (reldate=7) returned 6 hits, 3 already recorded; <b>1 new paper added</b>: <b>pubmed:43158996</b> — a systematic review/meta-analysis focused on Quince Therapeutics' eDSP (EryDex, an adjacent A-T indication) alone; neither Phase 3 trial met its primary endpoint, though a high-dose subgroup showed a statistically significant secondary-endpoint (full-ICARS) improvement (p=0.004), an effect the authors themselves note rests partly on a subgroup and secondary outcome with uncertain clinical relevance. The other 2 hits were not added: an Alzheimer's & Dementia conference abstract supplement (not a single study) and a routine GeneReviews chapter revision for GAA-FGF14 ataxia (content dated 1993, not new data). <b>Company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead ARO-ATXN2): all findings were already-recorded facts (Biohaven's resubmitted NDA accepted by FDA with a 2027 Q1 PDUFA target; VO659's London site completed enrollment in November; ARO-ATXN2 still enrolling), <b>no new verifiable progress within the last 7 days</b>.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-09",
     "dateDisplay": "2026/12/09",
     "tag": "同日複查",
