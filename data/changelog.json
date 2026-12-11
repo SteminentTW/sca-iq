@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-11",
+    "dateDisplay": "2026/12/11",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-10，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，pageSize=40）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，pageSize=50）＋SCA1/2/3/6/7亞型／Machado-Joseph／ATXN2／polyglutamine ataxia查詢：近7天內（12/04–12/11）更新且不在既有57筆試驗清單內者僅3筆，逐一核對後均不符合收錄準則——NCT07980557（Mollii Suit數位復健服裝可行性研究，屬復健裝置非藥物/生物/細胞/基因/RNA療法）、NCT07190300（Novartis Tulmimetostat聯合Darolutamide/Abiraterone之前列腺癌試驗，SBMA同義詞擴展誤觸）、NCT07180355（Solid Biosciences SGT-212，僅行政性重新登錄，內容與既有trials.json記錄一致，無新資訊）。<b>本次CT.gov無新增競品試驗</b>。<b>PubMed</b>近7天（reldate=7）命中2篇，<b>均已收錄</b>（pubmed:43158996 於2026/12/09收錄、pubmed:43145233 於2026/12/07收錄），無新增。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2、Biogen/Ionis BIIB132、AAV基因療法、學名藥riluzole）：均為既有已收錄事實或早於7天窗口之舊聞（Biohaven troriluzole PCNS諮詢委員會會議日期官方仍未公布，與既有exclusivity.json記錄一致；Larimar nomlabofusp滾動式BLA已於2026/11/09收錄於results.json，本次查無後續更新），<b>無近7天內新增可查證進展</b>。<b>低頻維護排程判斷</b>（本routine的職責判斷，非臆測）：§1b-2已知資產點名查核上次於2026-12-08執行全部20項查詢、週期（7天）未到，本次仍以20項藥名逐一查核作交叉確認，候選額外登記（如IB1001舊版Hemophilia B產品、KPS-0373日本既有已完結試驗、CRD-002/NLX-112/SLS-005等同碼異病適應症）均為既有已知排除類型，<b>無缺漏</b>；events.json週檢上次於2026-12-09執行、週期未到，另以WebSearch複查ICAR 2026會後摘要集與NAF 2027年會現況，均維持現有記錄不變；patents.json／exclusivity.json月檢上次於2026-11-23執行、週期（約30天）未到，本次未重新逐頁核對。<b>本次無新增任何項目，僅完成每日掃描與各低頻項目之排程判斷</b>。",
+    "link": {
+      "label": "詳見 試驗雷達 ↗",
+      "tab": "si",
+      "anchor": "trialradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-10 (0-day gap), a normal daily scan with no backfill needed. <b>CT.gov</b> five-condition queries plus active-discovery broad scan (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING) and subtype/gene-target queries (SCA1/2/3/6/7, Machado-Joseph, ATXN2, polyglutamine ataxia): only 3 records updated in the last 7 days (12/04–12/11) were not already in the existing 57-trial list, and none met the inclusion criteria after review — NCT07980557 (a Mollii Suit digital rehabilitation-garment feasibility study, a rehab device rather than a drug/biologic/cell/gene/RNA therapy), NCT07190300 (a Novartis Tulmimetostat + Darolutamide/Abiraterone prostate-cancer trial, caught by the SBMA synonym expansion), and NCT07180355 (Solid Biosciences' SGT-212, a purely administrative re-registration whose content matches the existing trials.json entry with no new information). <b>No new competitor trials this run</b>. <b>PubMed</b> last 7 days (reldate=7) returned 2 hits, <b>both already recorded</b> (pubmed:43158996, logged 2026/12/09; pubmed:43145233, logged 2026/12/07) — nothing new. <b>Company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2, Biogen/Ionis BIIB132, AAV gene therapies, generic riluzole): all findings were either already-recorded facts or stale news predating the 7-day window (Biohaven's troriluzole PCNS advisory-committee meeting date remains unannounced, consistent with the existing exclusivity.json record; Larimar's rolling BLA completion for nomlabofusp was already logged to results.json on 2026/11/09, with no further update found) — <b>no new verifiable progress within the last 7 days</b>. <b>Low-frequency maintenance scheduling call</b> (this routine's own scheduling judgment, not speculation about content): the §1b-2 named-asset roll call last ran all 20 queries on 2026-12-08 and its 7-day cycle is not yet due, but this run also re-ran all 20 drug-name queries as a cross-check; the extra registrations found (e.g. IB1001's older Hemophilia B product, KPS-0373's completed older Japanese trials, CRD-002/NLX-112/SLS-005 hits under the same code for unrelated indications) were all already-known excluded categories, <b>no gaps found</b>. events.json's weekly review last ran 2026-12-09 and is not yet due; a supplementary WebSearch re-checked the ICAR 2026 post-conference abstract book and the NAF 2027 conference status, both unchanged from the existing record. patents.json/exclusivity.json's monthly review last ran 2026-11-23 and its ~30-day cycle is not yet due, so no page-by-page re-verification was performed this round. <b>No items were added today; this run completed the daily scan plus the scheduling checks for each low-frequency item</b>.",
+      "linkLabel": "See Trial Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-10",
     "dateDisplay": "2026/12/10",
     "tag": "每日掃描",
