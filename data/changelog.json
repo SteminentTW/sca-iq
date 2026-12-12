@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-12",
+    "dateDisplay": "2026/12/12",
+    "tag": "每日掃描 · 新增文獻",
+    "level": "info",
+    "body": "上次真正發布為2026-12-11，缺口0天，屬正常每日掃描，無需補跑（註：2026-12-11之更新原先被推到暫存分支未併入main，本次執行前已先補做快進合併並發布，公開站現已反映）。<b>CT.gov</b>五組適應症查詢＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING）＋SCA1/2/3型與Machado-Joseph／polyglutamine ataxia查詢：近7天（12/05–12/12）命中之更新筆數與既有57筆試驗清單比對，均為既有已收錄（NCT07180355 SGT-212、NCT07778836 nomlabofusp SC劑型、NCT07968662 AJ201 Ph3 ROMA-KD）或不符收錄準則（NCT07980557復健裝置、NCT07200505遠距復健非藥物、NCT07190300／NCT07723248均為SBMA同義詞擴展誤觸之前列腺癌試驗）。另查核Omaveloxolone（BIIB141/Skyclarys）新增2筆長期安全性監測子研究（NCT06628687、NCT07731971），本站既有3筆同藥物試驗已完整涵蓋其核准前後開發歷程，判斷此2筆屬核准後常規安全監測、非新增臨床訊號，<b>不另立新筆</b>，此為本次判斷call。<b>CT.gov無新增競品試驗</b>。<b>PubMed</b>近7天（reldate=7）命中3篇，其中2篇已於12/07、12/09收錄，<b>新增1篇</b>：<b>pubmed:43176654</b>（SCA1病理機轉綜述，膠質細胞觀點，Cells期刊）。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2、AnnJi AJ201/ROMA-KD）：均為既有已收錄事實（Biohaven PCNS諮詢委員會會議日期官方仍未公布、AnnJi ROMA-KD已於12/02收錄），<b>無近7天內新增可查證進展</b>。低頻維護排程判斷：§1b-2資產點名查核上次於2026-12-08執行、7天週期於今日(12/12)屆滿，<b>本次完整重跑20項藥名查詢</b>，唯一額外命中為<b>NCT06989853</b>（Methamphetamine Use Disorder試驗，以Troriluzole作藥物交互作用研究之共同介入藥物，適應症與SCA無關，不收錄），其餘19項藥名均無新登記或狀態變更超出既有記錄；events.json週檢上次2026-12-09、未滿7天、本次略過；patents.json／exclusivity.json月檢上次2026-11-23、未滿30天、本次略過。所有來源本次均正常回應，無工具或網路異常。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan · new literature",
+      "body": "Last genuine publish was 2026-12-11, a 0-day gap, a normal daily scan with no backfill needed (note: the 2026-12-11 update had originally landed on a stray session branch that never reached main; before today's run it was fast-forward merged and published, so the public site now reflects it). <b>CT.gov</b> five-condition queries plus the active-discovery broad sweep (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING) and SCA1/2/3-type, Machado-Joseph and polyglutamine-ataxia queries: all updates from the last 7 days (12/05-12/12) were cross-checked against the existing 57-trial list and were either already filed (NCT07180355 SGT-212, NCT07778836 subcutaneous nomlabofusp, NCT07968662 AJ201 Phase 3 ROMA-KD) or did not meet inclusion criteria (NCT07980557, a rehab device; NCT07200505, non-drug telerehabilitation; NCT07190300/NCT07723248, prostate-cancer trials caught by the SBMA synonym expansion). Also checked: 2 new long-term safety-monitoring sub-studies for omaveloxolone (BIIB141/Skyclarys) appeared (NCT06628687, NCT07731971); since this site's existing 3 entries for the same drug already cover its pre- and post-approval development history, these 2 were judged routine post-approval safety monitoring rather than a new clinical signal and <b>were not filed as separate entries</b> — this is this run's own judgment call. <b>No new competitor trials this cycle.</b> <b>PubMed</b> (last 7 days, reldate=7) returned 3 hits; 2 were already filed on 12/07 and 12/09, and <b>1 new item was added</b>: <b>pubmed:43176654</b> (an SCA1 pathology-mechanism review from a glial-cell perspective, journal Cells). A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2, AnnJi AJ201/ROMA-KD) found only facts already on file (Biohaven's PCNS advisory-committee date remains officially unannounced; AnnJi's ROMA-KD was already filed on 12/02); <b>no new verifiable progress within the last 7 days</b>. Low-frequency maintenance scheduling: the §1b-2 named-asset roll call last ran on 2026-12-08, and its 7-day cycle fell due today (12/12), so <b>the full 20-drug-name re-run was performed this cycle</b>; the only extra hit was <b>NCT06989853</b> (a methamphetamine-use-disorder trial using troriluzole as a co-administered drug for an interaction study, an indication unrelated to SCA, not filed), and the other 19 drug names returned no new registrations or status changes beyond the existing record; the events.json weekly review last ran 2026-12-09 (under 7 days, skipped this cycle); the patents.json/exclusivity.json monthly review last ran 2026-11-23 (under 30 days, skipped this cycle). All sources responded normally this cycle, with no tool or network anomalies.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-11",
     "dateDisplay": "2026/12/11",
     "tag": "每日掃描",

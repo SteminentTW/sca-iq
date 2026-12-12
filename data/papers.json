@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43176654",
+    "date": "2026-12-12",
+    "dateDisplay": "2026/12/12",
+    "title": "Rethinking Spinocerebellar Ataxia Type 1: A Glial Perspective Beyond Purkinje Cell Degeneration.",
+    "journal": "Cells",
+    "tag": "SCA1 · 病理機轉綜述（膠質細胞觀點）",
+    "note": "→ 綜述文章，主張SCA1病理機轉應跳脫傳統「僅Purkinje細胞退化」框架、納入膠質細胞角色；屬機轉層次文獻，非治療性數據，僅依標題與期刊資訊收錄，未逐篇核對內文論點。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176654/",
+    "urlLabel": "論文 ↗ PubMed 43176654",
+    "en": {
+      "tag": "SCA1 · pathology-mechanism review (glial perspective)",
+      "journal": "Cells",
+      "note": "→ A review article arguing that SCA1 pathology should move beyond the traditional \"Purkinje-cell-only degeneration\" framework to incorporate a glial-cell role; a mechanism-level literature item, not therapeutic data, logged from title and journal metadata only without verifying the in-text arguments.",
+      "urlLabel": "Paper ↗ PubMed 43176654"
+    }
+  },
+  {
     "id": "pubmed:43158996",
     "date": "2026-12-09",
     "dateDisplay": "2026/12/09",
