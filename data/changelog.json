@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-13",
+    "dateDisplay": "2026/12/13",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-12，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，各40筆）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，50筆）：共取得127筆去重後紀錄，與既有57筆試驗清單逐一比對，近7天內有更新者均為既有已收錄，或不符收錄準則（如NCT07980557復健裝置、NCT07200505遠距復健運動、NCT07930481脊髓電刺激裝置、NCT07838883/NCT07887828/NCT07851376均為登記制/數位監測觀察性研究、NCT07013292為Omaveloxolone既有藥物之吞嚥困難臨床利用研究、NCT07190300/NCT07723248為SBMA同義詞擴展誤觸之前列腺癌試驗）。<b>CT.gov無新增競品試驗</b>。<b>PubMed</b>近7天（reldate=7）命中2篇，經比對<b>均已於先前收錄</b>（pubmed:43158996 Ataxia-Telangiectasia系統性回顧，非SCA範疇；pubmed:43145233 SCA2 rTMS病例報告，已於12/08收錄）。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2、AnnJi AJ201/ROMA-KD）：查得之事實均為既有已收錄內容（Biohaven NDA重新遞件2026/10已獲FDA受理、PDUFA訂於2027 Q1、諮詢委員會會議日期仍未公布；Vico VO659雙年劑量給藥為2026/02既有資訊；AnnJi ROMA-KD美國場址啟動為既有資訊），<b>無近7天內新增可查證進展</b>。低頻維護排程：§1b-2資產點名查核上次完整執行於2026-12-12、7天週期未滿，本次略過；events.json週檢上次2026-12-09、未滿7天，略過；patents.json／exclusivity.json月檢上次2026-11-23、未滿30天，略過。所有來源本次均正常回應，無工具或網路異常；本日無新增內容，meta.json仍按例更新lastScan。",
+    "link": {
+      "label": "詳見 試驗雷達 ↗",
+      "tab": "si",
+      "anchor": "trialradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-12, a 0-day gap, a normal daily scan with no backfill needed. <b>CT.gov</b> five-condition queries (sort=LastUpdatePostDate:desc, 40 each) plus the active-discovery broad sweep (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, 50 records) returned 127 de-duplicated records, each checked against the existing 57-trial list; every item updated within the last 7 days was either already filed or did not meet inclusion criteria (e.g. NCT07980557, a rehab device; NCT07200505, non-drug telerehabilitation exercise; NCT07930481, a spinal-cord-stimulation device; NCT07838883/NCT07887828/NCT07851376, registry/digital-monitoring observational studies; NCT07013292, a clinical-utility dysphagia study of the already-approved drug omaveloxolone; NCT07190300/NCT07723248, prostate-cancer trials caught by the SBMA synonym expansion). <b>No new competitor trials this cycle.</b> <b>PubMed</b> (last 7 days, reldate=7) returned 2 hits, both <b>already on file</b> (pubmed:43158996, an Ataxia-Telangiectasia systematic review outside the SCA scope; pubmed:43145233, an SCA2 rTMS case report already filed on 12/08). A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2, AnnJi AJ201/ROMA-KD) found only facts already on file (Biohaven's NDA resubmission was accepted by the FDA in Oct 2026 with a Q1 2027 PDUFA date and the advisory-committee date still unannounced; Vico's twice-yearly VO659 dosing dates to Feb 2026; AnnJi's ROMA-KD US site activation was already on file); <b>no new verifiable progress within the last 7 days</b>. Low-frequency maintenance: the §1b-2 named-asset roll call last ran in full on 2026-12-12 (under 7 days, skipped this cycle); the events.json weekly review last ran 2026-12-09 (under 7 days, skipped); the patents.json/exclusivity.json monthly review last ran 2026-11-23 (under 30 days, skipped). All sources responded normally with no tool or network anomalies; no new content today, meta.json's lastScan was updated as usual.",
+      "linkLabel": "See Trial Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-12",
     "dateDisplay": "2026/12/12",
     "tag": "每日掃描 · 新增文獻",
