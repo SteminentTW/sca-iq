@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-14",
+    "dateDisplay": "2026/12/14",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-12；缺口2天中，2026-12-13之每日更新先前已在另一分支完成但未併入main，本次執行前已確認可直接快進合併（fast-forward），故12-13內容已補實，本次僅需執行12-14當日掃描，無需重新補跑12-13來源查詢。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc）＋SCA1/2/3/6/7與Machado-Joseph亞型補充查詢：近7天內更新之筆數均為既有已收錄競品試驗，或不符收錄準則（復健/遠距運動裝置、觀察性自然史登記、SBMA同義詞擴展誤觸之前列腺癌試驗、Omaveloxolone孕期/哺乳期上市後觀察登記）。<b>CT.gov無新增競品試驗</b>。<b>PubMed</b>近7天（reldate=7）命中3篇，經逐篇比對<b>均已於先前收錄</b>（pubmed:43158996、pubmed:43145233、pubmed:42893779，其中42893779先前以epub日期2026-10-18建檔，本次確認為重複）。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2）查得之事實均為既有已收錄內容（Biohaven NDA重新遞件2026/10已獲FDA受理、PDUFA訂於2027 Q1；Vico VO659雙年劑量給藥為2026/02既有資訊；Arrowhead ARO-ATXN2 Ph1劑量遞增試驗持續收案中），<b>無近7天內新增可查證進展</b>。低頻維護排程：§1b-2資產點名查核上次完整執行於2026-12-12、7天週期未滿，略過；events.json週檢上次2026-12-09、未滿7天，略過；patents.json／exclusivity.json月檢上次2026-11-23、未滿30天，略過。所有來源本次均正常回應，無工具或網路異常；本日無新增內容，meta.json仍按例更新lastScan。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-12. Of the 2-day gap, the 2026-12-13 daily update had already been completed on a separate branch but never merged into main; before this run, that branch was confirmed fast-forwardable and was merged in, so 12-13's content is now complete and only the 12-14 scan itself needed to run (no re-run of 12-13's source queries was needed). <b>CT.gov</b> five-condition queries (sort=LastUpdatePostDate:desc) plus SCA1/2/3/6/7 and Machado-Joseph subtype checks: every record updated within the last 7 days was either already on file or did not meet inclusion criteria (rehab/telerehab exercise devices, observational natural-history registries, prostate-cancer trials caught by the SBMA synonym expansion, and a post-marketing pregnancy/lactation observational registry for omaveloxolone). <b>No new competitor trials this cycle.</b> <b>PubMed</b> (last 7 days, reldate=7) returned 3 hits, all <b>already on file</b> after item-by-item comparison (pubmed:43158996, pubmed:43145233, pubmed:42893779 — the last was previously filed under its 2026-10-18 epub date and confirmed as a duplicate this cycle). A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2) found only facts already on file (Biohaven's NDA resubmission was accepted by the FDA in Oct 2026 with a Q1 2027 PDUFA date; Vico's twice-yearly VO659 dosing dates to Feb 2026; Arrowhead's ARO-ATXN2 Phase 1 dose-escalation trial remains enrolling); <b>no new verifiable progress within the last 7 days</b>. Low-frequency maintenance: the §1b-2 named-asset roll call last ran in full on 2026-12-12 (under 7 days, skipped); the events.json weekly review last ran 2026-12-09 (under 7 days, skipped); the patents.json/exclusivity.json monthly review last ran 2026-11-23 (under 30 days, skipped). All sources responded normally with no tool or network anomalies; no new content today, meta.json's lastScan was updated as usual.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-13",
     "dateDisplay": "2026/12/13",
     "tag": "每日掃描",
