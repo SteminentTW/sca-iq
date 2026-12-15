@@ -478,7 +478,7 @@
     "ticker": "未上市 Private",
     "mechanism": "小分子（降解突變雄性素受體、活化 Nrf1/Nrf2）",
     "pipeline": "AJ201（rosolutamide）｜SBMA：Ph1b/2a 完成，Ph3 樞紐試驗「ROMA-KD」已於 2026/12/02 登錄 ClinicalTrials.gov（NCT07968662，估計收案 200 人，尚未開始收案）；FDA 孤兒藥資格另含 HD 與 SCA",
-    "insight": "台灣本土的 polyQ 業者。臨床目前僅在 SBMA（甘迺迪症），但孤兒藥資格已涵蓋 SCA，是最可能從鄰近適應症切入 SCA 的在地公司。美國權利已授權 Avenue Therapeutics。⚠️ 但美國權利處於爭議中：Avenue 於 2025-03 向國際仲裁法院聲請緊急禁制令，要求禁止安基進一步分析 AJ201 的 1b/2a 檢體，安基則主張對方一再拖延解盲時程、未盡合理商業努力；2026/10 PR Newswire 一手新聞稿對授權現狀未提及 Avenue，無法由此確認爭議後續，仍維持既有記錄不臆測。",
+    "insight": "台灣本土的 polyQ 業者。臨床目前僅在 SBMA（甘迺迪症），但孤兒藥資格已涵蓋 SCA，是最可能從鄰近適應症切入 SCA 的在地公司。<b>先前與 Avenue Therapeutics 之美國授權爭議已於 2025/04/24 經雙方簽署終止暨計畫轉讓協議和解</b>：安基須分兩期支付 Avenue 合計 200 萬美元，雙方互撤爭議並相互免責，AJ201 全部美國權利回歸安基；Avenue 另同意終止後 48 個月內不得開發、商業化、製造或銷售競爭產品。此筆依 Avenue 之 SEC 10-Q／10-K 申報文件核實，解除本站先前因僅見台灣媒體轉載而留置之不確定標記。",
     "threat": "low",
     "url": "https://www.ajpharm.com/",
     "match": [
@@ -506,6 +506,10 @@
       {
         "date": "2026/12/02",
         "text": "ROMA-KD（NCT07968662）正式登錄 ClinicalTrials.gov：52 週隨機雙盲安慰劑對照＋52 週開放標籤延伸，估計收案 200 人，限男性、≥18 歲、SBMA 基因確診，狀態尚未開始收案，估計 2027/02 起始、2029/03 主要完成"
+      },
+      {
+        "date": "2025/04/24",
+        "text": "與 Avenue Therapeutics 簽署終止暨計畫轉讓協議，和解先前之美國授權爭議：安基支付合計 200 萬美元，雙方互撤爭議並相互免責，AJ201 美國權利回歸安基；Avenue 同意 48 個月內不得開發競爭產品。依 Avenue 2025 年度 SEC 10-Q／10-K 申報文件核實"
       }
     ],
     "en": {
@@ -515,7 +519,7 @@
       "ticker": "Private",
       "mechanism": "Small molecule (degrades mutant androgen receptor; activates Nrf1/Nrf2)",
       "pipeline": "AJ201 (rosolutamide) | SBMA: Ph1b/2a complete; the pivotal Phase 3 trial \"ROMA-KD\" (NCT07968662, estimated enrolment 200, not yet recruiting) was registered on ClinicalTrials.gov on 2026/12/02; FDA orphan designation also covers HD and SCA",
-      "insight": "A Taiwan-based polyQ player. Clinical work is in SBMA (Kennedy's disease) only, but its orphan designation already covers SCA, making it the local company most likely to enter SCA from an adjacent indication. US rights are licensed to Avenue Therapeutics. Note that the US rights are in dispute: in March 2025 Avenue sought an emergency injunction from the International Court of Arbitration to bar AnnJi from further analysis of the AJ201 Ph1b/2a samples, while AnnJi contends the licensee repeatedly delayed the unblinding schedule and failed to make reasonable commercial efforts; a primary 2026/10 PR Newswire release on the Phase 3 trial does not mention Avenue, so the dispute's current status cannot be confirmed from it and the existing record is kept without speculation.",
+      "insight": "A Taiwan-based polyQ player. Clinical work is in SBMA (Kennedy's disease) only, but its orphan designation already covers SCA, making it the local company most likely to enter SCA from an adjacent indication. <b>The earlier US licensing dispute with Avenue Therapeutics was settled on 2025/04/24 via a signed Termination and Program Transfer Agreement</b>: AnnJi paid Avenue a total of US$2.0 million in two installments, both sides withdrew their claims and exchanged mutual releases, and full US rights to AJ201 reverted to AnnJi; Avenue separately agreed not to develop, commercialise, manufacture or sell a competing product for 48 months. Verified against Avenue's own SEC 10-Q/10-K filings, resolving the uncertainty this site previously flagged when only Taiwanese media coverage was available.",
       "updates": [
         {
           "date": "2025/03",
@@ -536,6 +540,10 @@
         {
           "date": "2026/12/02",
           "text": "ROMA-KD (NCT07968662) was formally registered on ClinicalTrials.gov: a 52-week randomised double-blind placebo-controlled study plus a 52-week open-label extension, estimated enrolment 200, restricted to males ≥18 with a confirmed genetic diagnosis of SBMA, status not yet recruiting, estimated start 2027/02 and primary completion 2029/03"
+        },
+        {
+          "date": "2025/04/24",
+          "text": "Signed a Termination and Program Transfer Agreement with Avenue Therapeutics settling the earlier US licensing dispute: AnnJi paid Avenue a total of US$2.0 million in two installments, both sides withdrew their claims and exchanged mutual releases, and US rights to AJ201 reverted to AnnJi; Avenue agreed not to develop a competing product for 48 months. Verified against Avenue's 2025 SEC 10-Q/10-K filings"
         }
       ]
     },

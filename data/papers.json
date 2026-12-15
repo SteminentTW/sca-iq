@@ -1,5 +1,42 @@
 [
   {
+    "id": "pubmed:42849276",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Reduction of interleukin-6 levels in patients with Friedreich's Ataxia treated with omaveloxolone.",
+    "journal": "Journal of the Neurological Sciences",
+    "tag": "FA · Omaveloxolone 真實世界追蹤（發炎生物標記）",
+    "note": "→義大利巴勒摩大學單中心真實世界追蹤（n=20、Omav 150mg/日、48週）：安全性良好、僅1人因故停藥，未見新增安全疑慮；<b>IL-6（發炎指標）隨追蹤呈持續且顯著下降</b>，作者解讀為支持該藥免疫調節／疾病修飾假說之佐證，惟樣本小、無對照組，不構成療效證明。適應症為FA、非SCA，與Stemchymal不直接競爭；供觀察Nrf2路徑藥物發炎生物標記變化之參考。",
+    "highlight": false,
+    "company": "biogen-omav",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42849276/",
+    "urlLabel": "論文 ↗ PubMed 42849276",
+    "en": {
+      "tag": "FA · Omaveloxolone real-world follow-up (inflammatory biomarker)",
+      "journal": "Journal of the Neurological Sciences",
+      "note": "→ A single-centre real-world follow-up from the University of Palermo (n=20, Omav 150mg/day, 48 weeks): favourable safety, only 1 discontinuation, no new safety signal; <b>IL-6 (an inflammatory marker) showed a progressive and statistically significant decline</b> over follow-up, which the authors read as supporting an immunomodulatory/disease-modifying hypothesis for the drug, though the small, uncontrolled design falls short of proving efficacy. Indication is FA, not SCA, so it does not compete directly with Stemchymal; recorded as a reference point for inflammatory-biomarker shifts under Nrf2-pathway drugs.",
+      "urlLabel": "Paper ↗ PubMed 42849276"
+    }
+  },
+  {
+    "id": "pubmed:43187933",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Electroconvulsive Therapy for Psychiatric Symptoms in Patients with Cerebellar Ataxia: A Case Report with Systematic Review.",
+    "journal": "Cerebellum",
+    "tag": "SCA3 · 精神症狀處置病例報告＋系統性回顧",
+    "note": "→日本東京都松澤醫院病例報告：一名SCA3病人合併難治性續發性精神病症狀，以電痙攣治療（ECT）後緩解；併系統性回顧ECT用於小腦性共濟失調精神症狀之既有文獻。屬症狀管理層次個案文獻，非疾病修飾療法、與Stemchymal機轉無關，僅供SCA3精神共病照護參考，依標題與摘要收錄、未逐篇核對系統性回顧內文。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187933/",
+    "urlLabel": "論文 ↗ PubMed 43187933",
+    "en": {
+      "tag": "SCA3 · psychiatric-management case report + systematic review",
+      "journal": "Cerebellum",
+      "note": "→ A case report from Tokyo Metropolitan Matsuzawa Hospital: a patient with SCA3 and treatment-resistant secondary psychotic symptoms remitted after electroconvulsive therapy (ECT), alongside a systematic review of existing literature on ECT for psychiatric symptoms in cerebellar ataxia. A symptom-management case-level item, not a disease-modifying therapy and unrelated to Stemchymal's mechanism; recorded only as a reference for psychiatric comorbidity care in SCA3, logged from title and abstract without verifying the systematic review's in-text findings.",
+      "urlLabel": "Paper ↗ PubMed 43187933"
+    }
+  },
+  {
     "id": "pubmed:43176654",
     "date": "2026-12-12",
     "dateDisplay": "2026/12/12",
