@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-16",
+    "dateDisplay": "2026/12/16",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-15，缺口1天（即今日），屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，各40筆）＋主動發現廣掃（RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING）＋SCA1/2/3/6/7、Machado-Joseph、ATXN1/2/3/7亞型查詢：近7天內更新之筆數僅4筆，均為既有已收錄競品試驗或不符收錄準則——NCT06672445（Arrowhead ARO-ATXN2，僅登錄狀態例行性再驗證，無實質變化）、NCT07721025（Lexeo LX2006 Ph2，僅statusVerifiedDate例行更新，收案數與站點均未變）、NCT06898645（小腦經顱磁刺激裝置，屬復健性介入排除）、NCT04944940（SBMA生物標記自然史觀察登記，屬純觀察性排除）。<b>CT.gov無新增競品試驗、既有試驗亦無需更新之狀態變化</b>。§1b-2已知資產點名查核、events.json週檢、patents.json／exclusivity.json月檢均已於2026-12-15執行，週期／月期尚未屆滿，本次略過。<b>PubMed</b>近7天（reldate=7）命中5篇，經逐篇核對<b>均非新增</b>：pubmed:43187933（ECT緩解SCA3續發精神症狀案例報告，已於12-15收錄）、pubmed:43186082（1993年SCA34 GeneReviews條目重新索引，非真正新內容）、其餘3篇（43158996、42893779、42849276）均已於先前收錄。<b>公司/產業新聞</b>WebSearch（Steminent/Stemchymal、Biohaven troriluzole、Vico VO659、Arrowhead/Sarepta ARO-ATXN2、AnnJi AJ201/ROMA-KD）查得之事實均為既有已收錄內容（REPROCELL日本申請、Biohaven 2025/11 CRL、Vico 2026/02雙年劑量給藥、AnnJi 2026/10 Ph3 ROMA-KD FDA核准），<b>無近7天內新增可查證進展</b>。所有來源本次均正常回應，無工具或網路異常；本日無新增內容，meta.json仍按例更新lastScan。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-15, a 1-day gap (i.e. today), normal daily cadence with no backfill needed. <b>CT.gov</b> five-condition queries (sort=LastUpdatePostDate:desc, 40 each) plus the active-discovery broad sweep (RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING) plus SCA1/2/3/6/7, Machado-Joseph and ATXN1/2/3/7 subtype queries: only 4 records were updated within the last 7 days, all either already on file or excluded by the inclusion criteria — NCT06672445 (Arrowhead ARO-ATXN2, a routine registry re-verification with no substantive change), NCT07721025 (Lexeo LX2006 Phase 2, a routine statusVerifiedDate refresh only, enrolment and site count unchanged), NCT06898645 (a cerebellar transcranial magnetic stimulation device, excluded as a rehabilitative intervention), and NCT04944940 (an SBMA biomarker natural-history observational registry, excluded as purely observational). <b>No new competitor trials, and no status changes needed on existing trials.</b> The §1b-2 named-asset roll call, the events.json weekly review and the patents.json/exclusivity.json monthly review were all run on 2026-12-15; their respective cycles are not yet due, so all three were skipped today. <b>PubMed</b> (last 7 days, reldate=7) returned 5 hits, none genuinely new on review: pubmed:43187933 (an ECT case report for secondary psychiatric symptoms in SCA3, already logged on 12-15), pubmed:43186082 (a 1993 SCA34 GeneReviews entry re-indexed, not genuinely new content), and the remaining 3 (43158996, 42893779, 42849276) already on file. A <b>company/industry news</b> WebSearch (Steminent/Stemchymal, Biohaven troriluzole, Vico VO659, Arrowhead/Sarepta ARO-ATXN2, AnnJi AJ201/ROMA-KD) found only facts already on file (REPROCELL's Japan filing, Biohaven's November 2025 CRL, Vico's February 2026 twice-yearly dosing, and AnnJi's October 2026 FDA clearance of the Phase 3 ROMA-KD trial); <b>no genuinely new progress within the last 7 days</b>. All sources responded normally this cycle with no tool or network anomalies; no new content today, meta.json's lastScan updated as usual.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",
     "tag": "每日掃描",
