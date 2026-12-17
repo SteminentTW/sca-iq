@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43198007",
+    "date": "2026-12-16",
+    "dateDisplay": "2026/12/16",
+    "title": "Prevalence and Progression of Nonataxic Signs and Symptoms in Patients With Polyglutamine Spinocerebellar Ataxias.",
+    "journal": "Neurology · Petit E, Klockgether T, Thomas Q, Jacobi H, Schmitz-Hübsch T, Ashizawa T, Durr A, Tezenas du Montcel S, Coarelli G",
+    "tag": "SCA 自然史",
+    "note": "→歐洲SCA自然史世代（ESMI/EUROSCA系列研究者）對polyQ型SCA病人非運動失調症狀（如認知、精神、自律神經等）之盛行率與病程進展分析；可作為臨床終點設計與未來療效評估之參考背景資料，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198007/",
+    "urlLabel": "論文 ↗ PubMed 43198007",
+    "en": {
+      "tag": "SCA natural history",
+      "journal": "Neurology · Petit E, Klockgether T, Thomas Q, Jacobi H, Schmitz-Hübsch T, Ashizawa T, Durr A, Tezenas du Montcel S, Coarelli G",
+      "note": "→ Analysis from a European SCA natural-history cohort (ESMI/EUROSCA-lineage investigators) of the prevalence and progression of nonataxic signs and symptoms (e.g. cognitive, psychiatric, autonomic) in polyglutamine SCA patients; a reference point for clinical-endpoint design and future efficacy assessment, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43198007"
+    }
+  },
+  {
     "id": "pubmed:42849276",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",

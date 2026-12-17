@@ -397,7 +397,7 @@
     "drug": "LX2006 (AAVrh.10hFXN)",
     "mechanism": "AAV 基因療法（遞送 FXN／frataxin 基因）",
     "phase": "Ph2",
-    "status": "收案中（SUNRISE-FA 2 註冊型；2026/06/25 啟動、n=26，主要指標＝心臟 MRI 左心室質量指數自基線變化）。<b>2026/09/02 登錄更新：首個臨床站點上線——南佛羅里達大學（Tampa, FL）</b>，目前登錄僅此 1 站。主要完成日預估 2032/06。",
+    "status": "收案中（SUNRISE-FA 2 註冊型；2026/06/25 啟動、n=26，主要指標＝心臟 MRI 左心室質量指數自基線變化）。<b>2026/09/02 登錄更新：首個臨床站點上線——南佛羅里達大學（Tampa, FL）</b>，當時僅此 1 站。<b>2026/12/14 登錄更新：站點大幅擴增至 22 處、橫跨 9 國</b>（美國 9 站、巴西 5 站，另含加拿大、捷克、法國、德國、義大利、西班牙，及英國 2 站），試驗已進入多國同步收案階段。主要完成日預估 2032/06。",
     "sponsor": "Lexeo Therapeutics",
     "us": false,
     "url": "https://clinicaltrials.gov/study/NCT07721025",
@@ -405,7 +405,7 @@
       "drug": "LX2006 (AAVrh.10hFXN)",
       "mechanism": "AAV gene therapy (delivers the FXN/frataxin gene)",
       "phase": "Ph2",
-      "status": "Recruiting (SUNRISE-FA 2 registrational; started 2026/06/25, n=26, primary endpoint = change from baseline in LV mass index by cardiac MRI). <b>Registry update 2026/09/02: the first clinical site is now listed — the University of South Florida (Tampa, FL)</b>, and it remains the only site on the record. Estimated primary completion 2032/06.",
+      "status": "Recruiting (SUNRISE-FA 2 registrational; started 2026/06/25, n=26, primary endpoint = change from baseline in LV mass index by cardiac MRI). <b>Registry update 2026/09/02: the first clinical site went live</b> — the University of South Florida (Tampa, FL) — the only site at that time. <b>Registry update 2026/12/14: sites expanded sharply to 22 across 9 countries</b> (9 in the US, 5 in Brazil, plus Canada, Czechia, France, Germany, Italy, Spain, and 2 in the UK); the trial has entered simultaneous multi-country enrollment. Estimated primary completion 2032/06.",
       "sponsor": "Lexeo Therapeutics"
     }
   },
