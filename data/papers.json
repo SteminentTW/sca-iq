@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43186082",
+    "date": "2026-12-10",
+    "dateDisplay": "2026/12/10",
+    "title": "Spinocerebellar Ataxia Type 34.",
+    "journal": "GeneReviews(®) · Maki N, Gao J, Xiao C (University of Washington, Seattle)",
+    "tag": "SCA34 疾病綜述（GeneReviews）",
+    "note": "→ ELOVL4基因變異所致罕見SCA亞型之臨床特徵、遺傳模式與診斷標準綜述，GeneReviews權威百科性章節，非新數據或新療法進展。",
+    "highlight": false,
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK626272/",
+    "urlLabel": "論文 ↗ PubMed 43186082",
+    "en": {
+      "tag": "SCA34 disease overview (GeneReviews)",
+      "journal": "GeneReviews(®) · Maki N, Gao J, Xiao C (University of Washington, Seattle)",
+      "note": "→ Authoritative encyclopedic GeneReviews chapter on the clinical features, inheritance pattern and diagnostic criteria of this rare ELOVL4-related SCA subtype; not new data or a therapeutic development.",
+      "urlLabel": "Paper ↗ PubMed 43186082"
+    }
+  },
+  {
     "id": "pubmed:43198007",
     "date": "2026-12-16",
     "dateDisplay": "2026/12/16",
