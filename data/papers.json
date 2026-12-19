@@ -1,5 +1,59 @@
 [
   {
+    "id": "pubmed:43211214",
+    "date": "2026-12-18",
+    "dateDisplay": "2026/12/18",
+    "title": "Cerebellar iTBS modulates cortical excitability in spinocerebellar ataxia type 3: A TMS-EMG study.",
+    "journal": "Neurophysiol Clin",
+    "tag": "SCA3 神經調控／生理學",
+    "note": "→ 以TMS-EMG評估小腦iTBS對SCA3皮質興奮性之影響；屬神經調控機轉研究，非藥物療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211214/",
+    "urlLabel": "論文 ↗ PubMed 43211214",
+    "en": {
+      "tag": "SCA3 neuromodulation / physiology",
+      "journal": "Neurophysiol Clin",
+      "note": "→ TMS-EMG study of cerebellar iTBS effects on cortical excitability in SCA3; a neuromodulation mechanism study, not a drug efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43211214"
+    }
+  },
+  {
+    "id": "pubmed:43203378",
+    "date": "2026-12-17",
+    "dateDisplay": "2026/12/17",
+    "title": "Personal Experiences in the Health-Disease Process of Spinocerebellar Ataxia 7: A Phenomenological Study.",
+    "journal": "Cerebellum",
+    "tag": "SCA7 病患經驗",
+    "note": "→ SCA7病患疾病歷程之質性研究，可作為病患端負擔與照護需求背景；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203378/",
+    "urlLabel": "論文 ↗ PubMed 43203378",
+    "en": {
+      "tag": "SCA7 patient experience",
+      "journal": "Cerebellum",
+      "note": "→ Qualitative study of patient experience in SCA7; background on disease burden and care needs, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43203378"
+    }
+  },
+  {
+    "id": "pubmed:43200669",
+    "date": "2026-12-19",
+    "dateDisplay": "2026/12/19",
+    "title": "Behavioural and Multimodal Neuroimaging Correlates of Pulmonary Dysfunction in Spinocerebellar Ataxia Type 3.",
+    "journal": "Eur J Neurosci（2026 Dec）",
+    "tag": "SCA3 自然史／影像",
+    "note": "→ 探討SCA3肺功能異常之行為與多模態影像相關性，可作為終點／生物標記背景參考；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200669/",
+    "urlLabel": "論文 ↗ PubMed 43200669",
+    "en": {
+      "tag": "SCA3 natural history / imaging",
+      "journal": "Eur J Neurosci (2026 Dec)",
+      "note": "→ Behavioural and multimodal imaging correlates of pulmonary dysfunction in SCA3; background for endpoints and biomarkers, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43200669"
+    }
+  },
+  {
     "id": "pubmed:43198005",
     "date": "2026-12-17",
     "dateDisplay": "2026/12/17",
