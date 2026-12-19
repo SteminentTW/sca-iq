@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-19",
+    "dateDisplay": "2026/12/19",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次發布為2026-12-18，缺口0天。CT.gov五組適應症查詢近期更新者經逐筆核對，無符合收錄準則的新療法試驗（NCT06628687為Biogen omaveloxolone孕哺乳監測觀察性研究、NCT07200505／NCT07731971為復健／數位評估、NCT07190300／NCT07723248為前列腺癌同義詞誤觸，均排除）。新增2則文獻：<b>Neurology〈SCA非運動失調徵象〉</b>與<b>Gene4SCA知識庫</b>。",
+    "link": { "label": "詳見 文獻雷達 ↗", "tab": "si", "anchor": "litradar" },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last published 2026-12-18, gap 0 days. Recently updated CT.gov records across the five indication queries were checked one by one; none met the inclusion criteria for a new therapeutic trial (NCT06628687 is Biogen's omaveloxolone pregnancy/lactation surveillance study, NCT07200505 and NCT07731971 are rehabilitation/digital assessment, NCT07190300 and NCT07723248 are prostate-cancer synonym hits; all excluded). Added 2 papers: <b>Neurology, nonataxic signs in SCA</b> and the <b>Gene4SCA knowledgebase</b>.",
+      "linkLabel": "See Literature Radar ↗"
+    }
+  },
+  {
     "date": "2026-12-18",
     "dateDisplay": "2026/12/18",
     "tag": "每日掃描",

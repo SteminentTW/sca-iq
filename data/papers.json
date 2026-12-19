@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43198005",
+    "date": "2026-12-17",
+    "dateDisplay": "2026/12/17",
+    "title": "Nonataxic Signs in Spinocerebellar Ataxia: Prevalence, Progression, and Predictive Power.",
+    "journal": "Neurology（2027 Jan 12 刊期，線上優先）· Amado DA 等",
+    "tag": "SCA 自然史／非運動症狀",
+    "note": "→ 探討SCA非運動失調徵象的盛行率、進展與預測力，可作為終點設計與病程背景參考；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198005/",
+    "urlLabel": "論文 ↗ PubMed 43198005",
+    "en": {
+      "tag": "SCA natural history / non-motor signs",
+      "journal": "Neurology (Jan 12 2027 issue, online ahead of print) · Amado DA et al.",
+      "note": "→ Examines prevalence, progression and predictive value of nonataxic signs in SCA; background for endpoint design, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43198005"
+    }
+  },
+  {
+    "id": "pubmed:43206656",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Gene4SCA: A Comprehensive Genetic and Phenotypic Knowledgebase for Spinocerebellar Ataxias.",
+    "journal": "Current Neuropharmacology · Jiang Q 等",
+    "tag": "SCA 基因／表型資料庫",
+    "note": "→ 整合SCA基因與表型資料的知識庫資源；屬研究工具，非療法或療效進展。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206656/",
+    "urlLabel": "論文 ↗ PubMed 43206656",
+    "en": {
+      "tag": "SCA genetic/phenotypic knowledgebase",
+      "journal": "Current Neuropharmacology · Jiang Q et al.",
+      "note": "→ A knowledgebase integrating SCA genetic and phenotypic data; a research resource, not a therapeutic or efficacy development.",
+      "urlLabel": "Paper ↗ PubMed 43206656"
+    }
+  },
+  {
     "id": "pubmed:43186082",
     "date": "2026-12-10",
     "dateDisplay": "2026/12/10",
