@@ -210,7 +210,7 @@
     "mechanism": "小分子<br>麩胺酸調節",
     "indication": "pan-SCA",
     "phase": "NDA 重新送件審查中",
-    "status": "<b style=\"color:#ffb27a\">FDA已受理重新送件 (2026/10/22)</b>；PDUFA目標日 2027 Q1；FDA另計劃召開PCNS諮詢委員會會議",
+    "status": "<b style=\"color:#ffb27a\">FDA已受理重新送件 (2026/10/22)</b>；PDUFA目標日 2027 Q1；<b>FDA週邊與中樞神經系統藥物諮詢委員會（PCNS）訂於2027/02/08召開會議</b>（聯邦公報2026/12/15公告）",
     "threatLabel": "中↑",
     "links": [
       {
@@ -224,13 +224,17 @@
       {
         "label": "重新送件受理 ↗ SEC 2026/10",
         "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
+      },
+      {
+        "label": "諮詢委員會公告 ↗ 聯邦公報 2026/12",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
       }
     ],
     "en": {
       "mechanism": "Small molecule<br>glutamate modulation",
       "indication": "pan-SCA",
       "phase": "NDA resubmission under review",
-      "status": "<b style=\"color:#ffb27a\">FDA accepted resubmission (2026/10/22)</b>; PDUFA goal date Q1 2027; FDA also plans to convene a PCNS AdCom meeting",
+      "status": "<b style=\"color:#ffb27a\">FDA accepted resubmission (2026/10/22)</b>; PDUFA goal date Q1 2027; the FDA Peripheral and Central Nervous System Drugs Advisory Committee is scheduled to meet on 2027/02/08 (Federal Register notice, 2026/12/15)",
       "threatLabel": "Mid↑",
       "links": [
         {
@@ -244,6 +248,10 @@
         {
           "label": "Resubmission accepted ↗ SEC 2026/10",
           "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
+        },
+        {
+          "label": "AdCom notice ↗ Federal Register 2026/12",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
         }
       ]
     },

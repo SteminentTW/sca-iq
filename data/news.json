@@ -1,5 +1,31 @@
 [
   {
+    "id": "biohaven-troriluzole-adcom-2026-12",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12",
+    "level": "info",
+    "tag": "SCA · 法規進度",
+    "body": "<b>FDA於2026/12/15公告，將於2027/02/08召開週邊與中樞神經系統藥物諮詢委員會（PCNS）會議，審議Biohaven troriluzole（Vyglxia）治療脊髓小腦萎縮症（SCA）之NDA（NDA 210862）</b>；該公告同時設立公開意見徵詢檔案。本案2025/11曾收到完全回覆信（CRL），2026/10/22重新送件獲FDA受理，PDUFA目標日為2027年第1季。",
+    "note": "→ 諮詢委員會建議不具約束力；審議結果尚未產生。",
+    "links": [
+      {
+        "label": "聯邦公報公告 ↗",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
+      }
+    ],
+    "en": {
+      "tag": "SCA · Regulatory",
+      "body": "<b>On 2026/12/15 the FDA published notice that the Peripheral and Central Nervous System Drugs Advisory Committee will meet on 2027/02/08 to discuss Biohaven's NDA for troriluzole (Vyglxia) in spinocerebellar ataxia (NDA 210862)</b>; the notice also opens a public docket for comments. The application received a complete response letter in 2025/11; the resubmission was accepted on 2026/10/22, with a PDUFA goal date in Q1 2027.",
+      "note": "→ Advisory committee recommendations are non-binding; no outcome has been issued.",
+      "links": [
+        {
+          "label": "Federal Register notice ↗",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
+        }
+      ]
+    }
+  },
+  {
     "id": "lexeo-lx2006-site-expansion-2026-12",
     "date": "2026-12-14",
     "dateDisplay": "2026/12",
@@ -133,32 +159,6 @@
         {
           "label": "Press release ↗ GlobeNewswire 2026/11/02",
           "url": "https://www.globenewswire.com/news-release/2026/11/02/3393014/0/en/lexeo-therapeutics-to-present-multiple-oral-and-poster-presentations-at-key-scientific-conferences-in-november.html"
-        }
-      ]
-    }
-  },
-  {
-    "id": "biohaven-resubmission-2026-10",
-    "date": "2026-10-22",
-    "dateDisplay": "2026/10",
-    "level": "hot",
-    "tag": "法規里程碑 · 競品動態",
-    "body": "<b>Biohaven troriluzole（Vyglxia®）用於SCA之NDA重新送件，2026/10/22獲FDA受理審查</b>。FDA認定本次送件為針對2025/11 CRL之完整回覆，核予<b>PDUFA目標日2027年第一季</b>，並計劃召開PCNS藥物諮詢委員會會議徵詢外部意見（確切日期未公布）。公司稱送件納入新增之正面支持性分析，具體數據未揭露。",
-    "note": "→ 最接近核准之口服競品重啟審查節奏，詳見results.json／exclusivity.json新增筆目。",
-    "links": [
-      {
-        "label": "Form 8-K ↗ SEC 2026/10/22",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
-      }
-    ],
-    "en": {
-      "tag": "Regulatory milestone · competitor news",
-      "body": "<b>Biohaven's troriluzole (Vyglxia®) NDA resubmission for SCA was accepted for FDA review on 2026/10/22</b>. The FDA considers it a complete response to the 2025/11 CRL, assigning a <b>PDUFA goal date of Q1 2027</b>, and plans to convene a PCNS Advisory Committee meeting for external input (date not yet announced). The company states the resubmission includes new supportive positive analyses, with no specific data disclosed.",
-      "note": "→ The oral rival closest to approval has restarted its review clock — see the new entries in results.json / exclusivity.json.",
-      "links": [
-        {
-          "label": "Form 8-K ↗ SEC 2026/10/22",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
         }
       ]
     }
