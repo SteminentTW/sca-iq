@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43217882",
+    "date": "2026-12-18",
+    "dateDisplay": "2026/12/18",
+    "title": "Generation of induced pluripotent stem cell line from an Indian spinocerebellar ataxia type 12 patient and an unaffected sibling.",
+    "journal": "Stem Cell Research · Reddy BK 等",
+    "tag": "SCA12 · iPSC 細胞模型資源",
+    "note": "→ 自一名印度SCA12患者及其未患病手足建立iPSC細胞株；屬基礎研究資源型論文，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217882/",
+    "urlLabel": "論文 ↗ PubMed 43217882",
+    "en": {
+      "tag": "SCA12 · iPSC cell-model resource",
+      "journal": "Stem Cell Research · Reddy BK et al.",
+      "note": "→ iPSC lines derived from an Indian SCA12 patient and an unaffected sibling; a basic-research resource, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43217882"
+    }
+  },
+  {
     "id": "pubmed:43198005",
     "date": "2026-12-17",
     "dateDisplay": "2026/12/17",
