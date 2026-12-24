@@ -1,11 +1,31 @@
 [
   {
+    "date": "2026-12-25",
+    "dateDisplay": "2026/12/25",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次發布為2026-12-19，缺口6天，依補跑上限僅回掃最近3天（2026-12-22至12-25）；2026-12-20至12-21<b>缺口未回補</b>。CT.gov五組適應症查詢於該期間無新增或更新的符合收錄準則之療法試驗。新增1則文獻：<b>SCA37 Alu 衍生 RNA 重複隔離 NOVA2</b>（RNA）。執行環境限制：依工作階段規則僅推送至指定開發分支（非main），公開網址是否更新無法保證。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last published 2026-12-19, gap 6 days; per the catch-up cap only the most recent 3 days (2026-12-22 to 12-25) were rescanned, and 2026-12-20 to 12-21 were <b>not backfilled</b>. The five CT.gov indication queries showed no new or updated therapeutic trials meeting inclusion criteria in that period. Added 1 paper: <b>SCA37 Alu-derived RNA repeat sequesters NOVA2</b> (RNA). Execution constraint: per session rules the push targets the designated development branch (not main), so the public site may not update."
+    }
+  },
+  {
     "date": "2026-12-19",
     "dateDisplay": "2026/12/19",
     "tag": "每日掃描",
     "level": "info",
     "body": "上次發布為2026-12-18，缺口0天。CT.gov五組適應症查詢近期更新者經逐筆核對，無符合收錄準則的新療法試驗（NCT06628687為Biogen omaveloxolone孕哺乳監測觀察性研究、NCT07200505／NCT07731971為復健／數位評估、NCT07190300／NCT07723248為前列腺癌同義詞誤觸，均排除）。新增2則文獻：<b>Neurology〈SCA非運動失調徵象〉</b>與<b>Gene4SCA知識庫</b>。",
-    "link": { "label": "詳見 文獻雷達 ↗", "tab": "si", "anchor": "litradar" },
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
     "en": {
       "tag": "Daily scan",
       "body": "Last published 2026-12-18, gap 0 days. Recently updated CT.gov records across the five indication queries were checked one by one; none met the inclusion criteria for a new therapeutic trial (NCT06628687 is Biogen's omaveloxolone pregnancy/lactation surveillance study, NCT07200505 and NCT07731971 are rehabilitation/digital assessment, NCT07190300 and NCT07723248 are prostate-cancer synonym hits; all excluded). Added 2 papers: <b>Neurology, nonataxic signs in SCA</b> and the <b>Gene4SCA knowledgebase</b>.",
@@ -18,7 +38,11 @@
     "tag": "每日掃描",
     "level": "info",
     "body": "上次真正發布為2026-12-17，缺口0天，屬正常每日掃描，無需補跑。<b>CT.gov</b>五組適應症查詢（sort=LastUpdatePostDate:desc，各50筆）＋主動發現廣掃＋SCA1/2/3/6/7、Machado-Joseph、ATXN1/2/3/7、polyglutamine ataxia亞型補充查詢：近7天內更新且不在既有57筆試驗清單內者僅3筆，逐一核對後均不符合收錄準則——NCT06898645（西安西京醫院小腦iTBS，rTMS類復健介入，已於前次掃描排除）、NCT07980557（Exopulse Mollii穿戴式神經調控背心，復健裝置非藥物/生物/細胞/基因療法）、NCT00196742（Genzyme/Sanofi法布瑞氏症酵素替代療法，與追蹤資產無關之同義詞誤觸）；NCT04944940（NINDS，SBMA臨床/分子/影像生物標記世代，純觀察無介入）亦核實排除。既有試驗NCT06672445（Arrowhead ARO-ATXN2）、NCT07721025（Lexeo LX2006）本次更新僅時間戳推進，狀態未變，不另記。<b>PubMed</b>（reldate=9）：命中6筆，5筆既有收錄，新增1則——<b>GeneReviews《Spinocerebellar Ataxia Type 34》</b>（2026/12/10，罕見ELOVL4相關SCA亞型臨床綜述百科章節，已收錄papers.json）。<b>公司新聞掃描</b>（Steminent Stemchymal、Biohaven Troriluzole、Vico VO659、Arrowhead ARO-ATXN2）：WebSearch均未查得本週新進展，Biohaven troriluzole自2025/11/05 FDA核發CRL後尚無後續重新送件/法規行動之公開報導。§1b-2已知資產點名查核（上次2026-12-15執行，7天週期未滿，本次略過）；events.json週檢（上次2026-12-17執行，週期未滿，本次略過）。<b>⚠️本次判斷：patents.json／exclusivity.json月檢上次實質執行為2026-10-23，距今已逾月檢週期（近8週未更新），列為缺口待下次執行時優先補做，本次因時間配置優先完成每日掃描主線而未展開逐筆專利核對，避免倉促查證導致錯誤。</b>",
-    "link": {"label": "詳見 文獻雷達 ↗", "tab": "si", "anchor": "litradar"},
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
     "en": {
       "tag": "Daily scan",
       "body": "Gap since the last real publish (2026-12-17) was 0 days, a normal daily scan with no backfill needed. <b>ClinicalTrials.gov</b>: the five-condition queries plus the active-discovery broad scan and SCA1/2/3/6/7, Machado-Joseph, ATXN1/2/3/7 and polyglutamine-ataxia subtype queries turned up only 3 records updated within the last 7 days that were not already in the existing 57-trial list; on review none met the inclusion criteria — NCT06898645 (Xijing Hospital cerebellar iTBS, an rTMS-type rehabilitation intervention already excluded in a prior scan), NCT07980557 (Exopulse Mollii wearable neuromodulation suit, a rehabilitation device rather than a drug/biologic/cell/gene therapy), and NCT00196742 (Genzyme/Sanofi enzyme-replacement therapy for Fabry disease, an unrelated synonym-expansion false positive). NCT04944940 (NINDS SBMA clinical/molecular/imaging biomarker cohort, observational with no intervention) was also excluded on review. Existing trials NCT06672445 (Arrowhead ARO-ATXN2) and NCT07721025 (Lexeo LX2006) only advanced their timestamp this round with no status change, so no new entry was logged. <b>PubMed</b> (reldate=9): 6 hits, 5 already on file, 1 new addition — a <b>GeneReviews chapter, \"Spinocerebellar Ataxia Type 34\"</b> (2026/12/10, an encyclopedic clinical review of this rare ELOVL4-related SCA subtype, added to papers.json). <b>Company news scan</b> (Steminent Stemchymal, Biohaven Troriluzole, Vico VO659, Arrowhead ARO-ATXN2): WebSearch found no new developments this week; no public report of further regulatory action from Biohaven on troriluzole since the FDA's Complete Response Letter of 2025-11-05. The §1b-2 named-asset check (last run 2026-12-15, within its 7-day cycle) and the events.json weekly check (last run 2026-12-17, within cycle) were both skipped this round. <b>⚠️ Judgment call: the patents.json/exclusivity.json monthly maintenance was last substantively run on 2026-10-23, now roughly 8 weeks overdue. It is flagged as a backlog item to prioritize next run; it was not attempted today to avoid a rushed, under-verified update in favor of completing the core daily scan.</b>"

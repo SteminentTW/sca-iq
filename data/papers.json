@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43234582",
+    "date": "2026-12-23",
+    "dateDisplay": "2026/12/23",
+    "title": "An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron localization.",
+    "journal": "RNA · Figueiredo AS、Loureiro JR 等",
+    "tag": "SCA37 機制",
+    "note": "→ 探討 SCA37（DAB1 ATTTC 重複插入）RNA 聚集體隔離 NOVA2 的機制；基礎機制研究，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234582/",
+    "urlLabel": "論文 ↗ PubMed 43234582",
+    "en": {
+      "tag": "SCA37 mechanism",
+      "journal": "RNA · Figueiredo AS, Loureiro JR et al.",
+      "note": "→ Examines how SCA37 (DAB1 ATTTC repeat insertion) RNA aggregates sequester NOVA2; basic mechanistic research, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43234582"
+    }
+  },
+  {
     "id": "pubmed:43198005",
     "date": "2026-12-17",
     "dateDisplay": "2026/12/17",
