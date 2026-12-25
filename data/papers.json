@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43217882",
+    "date": "2026-12-18",
+    "dateDisplay": "2026/12/18",
+    "title": "Generation of induced pluripotent stem cell line from an Indian spinocerebellar ataxia type 12 patient and an unaffected sibling.",
+    "journal": "Stem Cell Research · Reddy BK 等",
+    "tag": "SCA12／iPSC疾病模型",
+    "note": "→ 建立SCA12患者來源iPSC細胞株，屬疾病模型資源；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217882/",
+    "urlLabel": "論文 ↗ PubMed 43217882",
+    "en": {
+      "tag": "SCA12 / iPSC disease model",
+      "journal": "Stem Cell Research · Reddy BK et al.",
+      "note": "→ Generation of patient-derived iPSC lines for SCA12 as a disease-model resource; not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43217882"
+    }
+  },
+  {
+    "id": "pubmed:43211214",
+    "date": "2026-12-18",
+    "dateDisplay": "2026/12/18",
+    "title": "Cerebellar iTBS modulates cortical excitability in spinocerebellar ataxia type 3: A TMS-EMG study.",
+    "journal": "Neurophysiologie Clinique · He Y 等",
+    "tag": "SCA3／神經調節",
+    "note": "→ 小腦iTBS對SCA3皮質興奮性之神經生理研究；屬神經調節，非藥物或細胞療法讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211214/",
+    "urlLabel": "論文 ↗ PubMed 43211214",
+    "en": {
+      "tag": "SCA3 / neuromodulation",
+      "journal": "Neurophysiologie Clinique · He Y et al.",
+      "note": "→ Neurophysiology study of cerebellar iTBS on cortical excitability in SCA3; neuromodulation, not a drug or cell-therapy readout.",
+      "urlLabel": "Paper ↗ PubMed 43211214"
+    }
+  },
+  {
     "id": "pubmed:43198005",
     "date": "2026-12-17",
     "dateDisplay": "2026/12/17",
