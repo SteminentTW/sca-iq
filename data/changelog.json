@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-27",
+    "dateDisplay": "2026/12/27",
+    "tag": "每日掃描 · 無新增",
+    "level": "info",
+    "body": "上次發布為2026-12-26（main分支上最近一次「每日更新」為12-25），本次掃描2026-12-24起。CT.gov五組適應症查詢（LastUpdatePostDate 2026-12-24起）無更新紀錄，無新試驗。PubMed命中1篇（Alu衍生RNA重複序列／NOVA2，RNA期刊），與SCA追蹤資產無直接關聯，未收錄。公司／產業新聞之網路搜尋本次未執行（無人值守環境未載入搜尋工具），未新增新聞。",
+    "en": {
+      "tag": "Daily scan · no additions",
+      "body": "Last published 2026-12-26 (the latest 'daily update' commit on main is 12-25); this scan covers 2026-12-24 onward. CT.gov queries for the five indication groups (LastUpdatePostDate from 2026-12-24) returned no updates and no new trials. One PubMed hit (Alu-derived RNA repeat / NOVA2, journal RNA) has no direct relevance to tracked SCA assets and was not added. The company/industry news web search was not run this time (search tool not loaded in the unattended environment); no news added."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 新增文獻",
