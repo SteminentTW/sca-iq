@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "dateDisplay": "2026/12/28",
+    "tag": "每日掃描 · 無新增",
+    "level": "info",
+    "body": "上次發布為2026-12-26，缺口2天，已補掃12/24起範圍。CT.gov五組適應症查詢（LastUpdatePostDate 12/20起）無更新紀錄，無新試驗。PubMed近5天命中2筆（鑑別診斷案例系列、Alu衍生RNA重複序列研究）與追蹤資產無直接關聯，未收錄。選擇：本次依環境規定推送至開發分支 claude/eloquent-galileo-59xd53，而非 main，公開網站需合併後才會更新。",
+    "en": {
+      "tag": "Daily scan · no additions",
+      "body": "Previous publication was 2026-12-26 (2-day gap); the scan covered the range from 12/24. CT.gov queries across the five indications (LastUpdatePostDate from 12/20) returned no updates or new trials. Two PubMed hits (a differential-diagnosis case series and an Alu-derived RNA repeat study) were not related to tracked assets and were not added. Decision: pushed to development branch claude/eloquent-galileo-59xd53 rather than main per environment rules; the public site updates only after merge."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 新增文獻",
