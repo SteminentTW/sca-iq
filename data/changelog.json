@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "dateDisplay": "2026/12/29",
+    "tag": "每日掃描 · 無新增",
+    "level": "info",
+    "body": "上次真正發布為2026-12-25（依commit日期判定），缺口4天，超過補跑上限3天，依規則僅掃最近3天（2026-12-26起），12-25至12-26以前之日期不另回補。CT.gov五組適應症查詢（LastUpdatePostDate 2026-12-25起）僅命中NCT07870590（Graviton GV101，FA，已收錄）、NCT02741440（SCA7自然史）、NCT04708431（SBMA自然史觀察），均已收錄或非療法型試驗，無新增。PubMed近7天無與追蹤資產直接相關之新論文。本日無新增內容，僅更新掃描日期。另：依環境規定本次推送至開發分支，未直接推送main。",
+    "en": {
+      "tag": "Daily scan · no new items",
+      "body": "Last published 2026-12-25 (by commit date), a gap of 4 days, exceeding the 3-day catch-up limit; only the most recent 3 days (from 2026-12-26) were scanned. The five CT.gov indication queries (LastUpdatePostDate from 2026-12-25) returned only NCT07870590 (Graviton GV101, FA, already tracked), NCT02741440 (SCA7 natural history) and NCT04708431 (SBMA natural history observational); all are already tracked or not therapy trials, so nothing was added. PubMed (last 7 days) had no new papers directly related to tracked assets. No new content today; only the scan date was updated. Note: per environment rules this run was pushed to the development branch, not directly to main."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 新增文獻",
