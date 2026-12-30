@@ -210,7 +210,7 @@
     "mechanism": "小分子<br>麩胺酸調節",
     "indication": "pan-SCA",
     "phase": "NDA 重新送件審查中",
-    "status": "<b style=\"color:#ffb27a\">FDA已受理重新送件 (2026/10/22)</b>；PDUFA目標日 2027 Q1；FDA另計劃召開PCNS諮詢委員會會議",
+    "status": "<b style=\"color:#ffb27a\">FDA已受理重新送件 (2026/10/22)</b>；PDUFA目標日 2027 Q1；<b>FDA週邊與中樞神經系統藥物諮詢委員會（PCNS）訂於2027/02/08召開會議</b>（聯邦公報2026/12/15公告）",
     "threatLabel": "中↑",
     "links": [
       {
@@ -224,13 +224,17 @@
       {
         "label": "重新送件受理 ↗ SEC 2026/10",
         "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
+      },
+      {
+        "label": "諮詢委員會公告 ↗ 聯邦公報 2026/12",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
       }
     ],
     "en": {
       "mechanism": "Small molecule<br>glutamate modulation",
       "indication": "pan-SCA",
       "phase": "NDA resubmission under review",
-      "status": "<b style=\"color:#ffb27a\">FDA accepted resubmission (2026/10/22)</b>; PDUFA goal date Q1 2027; FDA also plans to convene a PCNS AdCom meeting",
+      "status": "<b style=\"color:#ffb27a\">FDA accepted resubmission (2026/10/22)</b>; PDUFA goal date Q1 2027; the FDA Peripheral and Central Nervous System Drugs Advisory Committee is scheduled to meet on 2027/02/08 (Federal Register notice, 2026/12/15)",
       "threatLabel": "Mid↑",
       "links": [
         {
@@ -244,6 +248,10 @@
         {
           "label": "Resubmission accepted ↗ SEC 2026/10",
           "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
+        },
+        {
+          "label": "AdCom notice ↗ Federal Register 2026/12",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
         }
       ]
     },
@@ -717,13 +725,21 @@
     "asset": "AMT-130（HD）／SCA AAV",
     "mechanism": "AAV 基因療法",
     "indication": "亨丁頓舞蹈症 HD<br>SCA（探索中）",
-    "phase": "HD 臨床後期／SCA 臨床前",
-    "status": "主資產 <b>AMT-130</b> 為亨丁頓舞蹈症（polyQ 疾病）AAV 基因療法，是 polyQ 領域「一次性基因療法能否改變病程」的重要參照；SCA 方向仍由學界與數家 biotech 探索、離臨床尚遠（uniQure AMT-150 近年已去優先化）。",
+    "phase": "HD BLA 審查中／SCA 臨床前",
+    "status": "主資產 <b>AMT-130</b> 為亨丁頓舞蹈症（polyQ 疾病）AAV 基因療法，是 polyQ 領域「一次性基因療法能否改變病程」的重要參照；SCA 方向仍由學界與數家 biotech 探索、離臨床尚遠（uniQure AMT-150 近年已去優先化）。<br><b>FDA 已受理 AMT-130 之 BLA 並授予優先審查（2026/11/02 公告），PDUFA 目標日 2027/05/01</b>；確認性 Ph3（NCT08000239）於 2026/12/17 登錄。",
     "threatLabel": "低(遠期)",
     "links": [
       {
         "label": "uniQure 官網 ↗",
         "url": "https://www.uniqure.com/"
+      },
+      {
+        "label": "BLA 優先審查 ↗ NeurologyLive",
+        "url": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
+      },
+      {
+        "label": "確認性 Ph3 ↗ NCT08000239",
+        "url": "https://clinicaltrials.gov/study/NCT08000239"
       }
     ],
     "en": {
@@ -731,13 +747,21 @@
       "asset": "AMT-130 (HD) / SCA AAV",
       "mechanism": "AAV gene therapy",
       "indication": "Huntington's disease<br>SCA (exploratory)",
-      "phase": "HD late-stage / SCA preclinical",
-      "status": "The lead asset <b>AMT-130</b> is an AAV gene therapy for Huntington's disease (a polyQ disorder) and a key reference for whether one-time gene therapy can modify a polyQ disease; the SCA direction remains academic and early-stage biotech work, far from the clinic (uniQure's AMT-150 has been deprioritised).",
+      "phase": "HD BLA under review / SCA preclinical",
+      "status": "The lead asset <b>AMT-130</b> is an AAV gene therapy for Huntington's disease (a polyQ disorder) and a key reference for whether one-time gene therapy can modify a polyQ disease; the SCA direction remains academic and early-stage biotech work, far from the clinic (uniQure's AMT-150 has been deprioritised).<br><b>The FDA has accepted the AMT-130 BLA with Priority Review (announced 2026/11/02), with a PDUFA target date of 2027/05/01</b>; the confirmatory Ph3 (NCT08000239) was registered on 2026/12/17.",
       "threatLabel": "Low (long-term)",
       "links": [
         {
           "label": "uniQure website ↗",
           "url": "https://www.uniqure.com/"
+        },
+        {
+          "label": "BLA Priority Review ↗ NeurologyLive",
+          "url": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
+        },
+        {
+          "label": "Confirmatory Ph3 ↗ NCT08000239",
+          "url": "https://clinicaltrials.gov/study/NCT08000239"
         }
       ]
     },

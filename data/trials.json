@@ -1,5 +1,73 @@
 [
   {
+    "nct": "NCT08000239",
+    "drug": "AMT-130（ifezuntirgene inilparvovec）",
+    "mechanism": "AAV5 基因療法（miHTT，雙側紋狀體內單次輸注）",
+    "phase": "Ph3（確認性）",
+    "status": "<b>尚未招募</b>（2026/12/17 首次登錄，12/22 更新）。隨機、開放標籤、評估者盲性，以 2:1 分派至 AMT-130 加標準照護或僅標準照護，追蹤 3 年；預估收案 <b>192 人</b>，納入 18–65 歲早期有症狀之<b>亨丁頓舞蹈症</b>病人。<b>主要指標為第 3 年總功能能力（TFC）自基線變化</b>。預估起始 2026/12、主要完成 2032/12。適應症屬 polyQ 鄰近圈層、非 SCA。",
+    "sponsor": "uniQure",
+    "us": false,
+    "url": "https://clinicaltrials.gov/study/NCT08000239",
+    "en": {
+      "drug": "AMT-130 (ifezuntirgene inilparvovec)",
+      "mechanism": "AAV5 gene therapy (miHTT, one-time bilateral intrastriatal infusion)",
+      "phase": "Ph3 (confirmatory)",
+      "status": "<b>Not yet recruiting</b> (first posted 2026/12/17, updated 12/22). Randomised, open-label, rater-blinded, 2:1 to AMT-130 plus standard of care or standard of care alone, over 3 years; estimated enrolment <b>192</b> adults aged 18–65 with early symptomatic <b>Huntington's disease</b>. <b>Primary endpoint: change from baseline in Total Functional Capacity (TFC) at year 3</b>. Estimated start 2026/12, primary completion 2032/12. The indication is an adjacent polyQ disorder, not SCA.",
+      "sponsor": "uniQure"
+    }
+  },
+  {
+    "nct": "NCT05579691",
+    "drug": "Nomlabofusp（CTI-1601）",
+    "mechanism": "融合蛋白（TAT-frataxin，皮下注射）",
+    "phase": "Ph2（劑量探索）",
+    "status": "<b>已完成</b>（2023/12/04）。雙盲、安慰劑對照劑量探索試驗，實收 <b>28 位</b> Friedreich's Ataxia 成人病人。登錄自 2024/11/29 起未再更新，未張貼結果；屬開發歷程補收。",
+    "sponsor": "Larimar Therapeutics",
+    "us": false,
+    "url": "https://clinicaltrials.gov/study/NCT05579691",
+    "en": {
+      "drug": "Nomlabofusp (CTI-1601)",
+      "mechanism": "Fusion protein (TAT-frataxin, subcutaneous)",
+      "phase": "Ph2 (dose exploration)",
+      "status": "<b>Completed</b> (2023/12/04). Double-blind, placebo-controlled dose-exploration trial; <b>28</b> adults with Friedreich's ataxia enrolled. Registration not updated since 2024/11/29 and no results posted; added as development history.",
+      "sponsor": "Larimar Therapeutics"
+    }
+  },
+  {
+    "nct": "NCT04519567",
+    "drug": "Nomlabofusp（CTI-1601）",
+    "mechanism": "融合蛋白（TAT-frataxin，皮下注射）",
+    "phase": "Ph1（多次遞增劑量）",
+    "status": "<b>已完成</b>（2021/03/16）。安慰劑對照多次遞增劑量試驗，實收 <b>27 位</b> Friedreich's Ataxia 病人。登錄自 2021/06/30 起未再更新，未張貼結果；屬開發歷程補收。",
+    "sponsor": "Larimar Therapeutics",
+    "us": false,
+    "url": "https://clinicaltrials.gov/study/NCT04519567",
+    "en": {
+      "drug": "Nomlabofusp (CTI-1601)",
+      "mechanism": "Fusion protein (TAT-frataxin, subcutaneous)",
+      "phase": "Ph1 (multiple ascending dose)",
+      "status": "<b>Completed</b> (2021/03/16). Placebo-controlled multiple-ascending-dose trial; <b>27</b> participants with Friedreich's ataxia enrolled. Registration not updated since 2021/06/30 and no results posted; added as development history.",
+      "sponsor": "Larimar Therapeutics"
+    }
+  },
+  {
+    "nct": "NCT04176991",
+    "drug": "Nomlabofusp（CTI-1601）",
+    "mechanism": "融合蛋白（TAT-frataxin，皮下注射）",
+    "phase": "Ph1（單次遞增劑量）",
+    "status": "<b>已完成</b>（2020/10/31）。安慰劑對照單次遞增劑量試驗，實收 <b>28 位</b> Friedreich's Ataxia 病人。登錄自 2020/11/12 起未再更新，未張貼結果；屬開發歷程補收。",
+    "sponsor": "Larimar Therapeutics",
+    "us": false,
+    "url": "https://clinicaltrials.gov/study/NCT04176991",
+    "en": {
+      "drug": "Nomlabofusp (CTI-1601)",
+      "mechanism": "Fusion protein (TAT-frataxin, subcutaneous)",
+      "phase": "Ph1 (single ascending dose)",
+      "status": "<b>Completed</b> (2020/10/31). Placebo-controlled single-ascending-dose trial; <b>28</b> participants with Friedreich's ataxia enrolled. Registration not updated since 2020/11/12 and no results posted; added as development history.",
+      "sponsor": "Larimar Therapeutics"
+    }
+  },
+  {
     "nct": "NCT07934303",
     "drug": "NBIB-0000223（Voyager TRACER AAV 基因療法）",
     "mechanism": "AAV 基因療法（Voyager TRACER 改造型囊膜，設計強化血腦屏障穿透與中樞遞送）<br>靜脈輸注遞送 frataxin（FXN）基因",

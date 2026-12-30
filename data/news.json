@@ -1,5 +1,65 @@
 [
   {
+    "id": "uniqure-amt130-bla-ph3-2026-12",
+    "date": "2026-12-17",
+    "dateDisplay": "2026/12",
+    "level": "info",
+    "tag": "鄰域 polyQ · 法規進度",
+    "body": "<b>uniQure 亨丁頓舞蹈症基因療法 AMT-130 之確認性 Ph3（NCT08000239）於 2026/12/17 登錄 ClinicalTrials.gov</b>，預估收案 192 人，主要指標為第 3 年 TFC。該產品之 BLA 已於 2026/11 獲 FDA 受理並授予優先審查，PDUFA 目標日為 <b>2027/05/01</b>。",
+    "note": "→ 適應症為亨丁頓舞蹈症，屬 polyQ 鄰近領域；審查結果尚未產生。",
+    "links": [
+      {
+        "label": "試驗登錄 ↗ NCT08000239",
+        "url": "https://clinicaltrials.gov/study/NCT08000239"
+      },
+      {
+        "label": "BLA 優先審查 ↗ NeurologyLive",
+        "url": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
+      }
+    ],
+    "en": {
+      "tag": "Adjacent polyQ · Regulatory",
+      "body": "<b>The confirmatory Ph3 (NCT08000239) of uniQure's Huntington's disease gene therapy AMT-130 was registered on ClinicalTrials.gov on 2026/12/17</b>, with an estimated enrolment of 192 and TFC at year 3 as the primary endpoint. The FDA accepted the BLA with Priority Review in 2026/11, with a PDUFA target date of <b>2027/05/01</b>.",
+      "note": "→ The indication is Huntington's disease, an adjacent polyQ disorder; no review outcome has been issued.",
+      "links": [
+        {
+          "label": "Registration ↗ NCT08000239",
+          "url": "https://clinicaltrials.gov/study/NCT08000239"
+        },
+        {
+          "label": "BLA Priority Review ↗ NeurologyLive",
+          "url": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
+        }
+      ]
+    }
+  },
+  {
+    "id": "biohaven-troriluzole-adcom-2026-12",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12",
+    "level": "info",
+    "tag": "SCA · 法規進度",
+    "body": "<b>FDA於2026/12/15公告，將於2027/02/08召開週邊與中樞神經系統藥物諮詢委員會（PCNS）會議，審議Biohaven troriluzole（Vyglxia）治療脊髓小腦萎縮症（SCA）之NDA（NDA 210862）</b>；該公告同時設立公開意見徵詢檔案。本案2025/11曾收到完全回覆信（CRL），2026/10/22重新送件獲FDA受理，PDUFA目標日為2027年第1季。",
+    "note": "→ 諮詢委員會建議不具約束力；審議結果尚未產生。",
+    "links": [
+      {
+        "label": "聯邦公報公告 ↗",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
+      }
+    ],
+    "en": {
+      "tag": "SCA · Regulatory",
+      "body": "<b>On 2026/12/15 the FDA published notice that the Peripheral and Central Nervous System Drugs Advisory Committee will meet on 2027/02/08 to discuss Biohaven's NDA for troriluzole (Vyglxia) in spinocerebellar ataxia (NDA 210862)</b>; the notice also opens a public docket for comments. The application received a complete response letter in 2025/11; the resubmission was accepted on 2026/10/22, with a PDUFA goal date in Q1 2027.",
+      "note": "→ Advisory committee recommendations are non-binding; no outcome has been issued.",
+      "links": [
+        {
+          "label": "Federal Register notice ↗",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a"
+        }
+      ]
+    }
+  },
+  {
     "id": "lexeo-lx2006-site-expansion-2026-12",
     "date": "2026-12-14",
     "dateDisplay": "2026/12",
@@ -107,58 +167,6 @@
         {
           "label": "News ↗ NeurologyLive 2026/11/12",
           "url": "https://www.neurologylive.com/view/gv101-gains-fda-fast-track-status-friedreich-ataxia-ahead-phase-2-trial"
-        }
-      ]
-    }
-  },
-  {
-    "id": "lexeo-lx2006-icar-2026-11",
-    "date": "2026-11-02",
-    "dateDisplay": "2026/11",
-    "level": "hot",
-    "tag": "ICAR 2026 前瞻 · 競品試驗讀出",
-    "body": "<b>Lexeo Therapeutics 宣布將於 ICAR 2026（2026/11/11，Atlanta）口頭發表 LX2006 基因療法治療 Friedreich's Ataxia 之 24/36 個月數據</b>：24 個月世代（n=11）mFARS 較自然史傾向配對對照呈統計顯著改善（每年2.13分，兩年累計4.26分）；36個月子群（n=7）較基線進一步改善逾4分（無同期對照）。",
-    "note": "→ Friedreich's Ataxia屬共濟失調鄰近疾病、非SCA，與Stemchymal®不直接競爭，收錄作同屬再生醫學/基因治療陣營之長期數據參考，詳見 results.json 新增筆目。",
-    "links": [
-      {
-        "label": "新聞稿 ↗ GlobeNewswire 2026/11/02",
-        "url": "https://www.globenewswire.com/news-release/2026/11/02/3393014/0/en/lexeo-therapeutics-to-present-multiple-oral-and-poster-presentations-at-key-scientific-conferences-in-november.html"
-      }
-    ],
-    "en": {
-      "tag": "ICAR 2026 preview · competitor trial readout",
-      "body": "<b>Lexeo Therapeutics announced it will give an oral presentation at ICAR 2026 (2026/11/11, Atlanta)</b> of 24/36-month data for its LX2006 gene therapy in Friedreich's ataxia: the 24-month cohort (n=11) showed a statistically significant mFARS improvement versus a propensity-matched natural-history control (2.13 points/year, 4.26 points over two years); a 36-month subset (n=7) showed a further improvement of over 4 points versus baseline (no concurrent control).",
-      "note": "→ Friedreich's ataxia is a neighbouring ataxia, not SCA, so it does not directly compete with Stemchymal®; recorded as long-term reference data within the broader regenerative/gene-therapy camp — see the new entry in results.json.",
-      "links": [
-        {
-          "label": "Press release ↗ GlobeNewswire 2026/11/02",
-          "url": "https://www.globenewswire.com/news-release/2026/11/02/3393014/0/en/lexeo-therapeutics-to-present-multiple-oral-and-poster-presentations-at-key-scientific-conferences-in-november.html"
-        }
-      ]
-    }
-  },
-  {
-    "id": "biohaven-resubmission-2026-10",
-    "date": "2026-10-22",
-    "dateDisplay": "2026/10",
-    "level": "hot",
-    "tag": "法規里程碑 · 競品動態",
-    "body": "<b>Biohaven troriluzole（Vyglxia®）用於SCA之NDA重新送件，2026/10/22獲FDA受理審查</b>。FDA認定本次送件為針對2025/11 CRL之完整回覆，核予<b>PDUFA目標日2027年第一季</b>，並計劃召開PCNS藥物諮詢委員會會議徵詢外部意見（確切日期未公布）。公司稱送件納入新增之正面支持性分析，具體數據未揭露。",
-    "note": "→ 最接近核准之口服競品重啟審查節奏，詳見results.json／exclusivity.json新增筆目。",
-    "links": [
-      {
-        "label": "Form 8-K ↗ SEC 2026/10/22",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
-      }
-    ],
-    "en": {
-      "tag": "Regulatory milestone · competitor news",
-      "body": "<b>Biohaven's troriluzole (Vyglxia®) NDA resubmission for SCA was accepted for FDA review on 2026/10/22</b>. The FDA considers it a complete response to the 2025/11 CRL, assigning a <b>PDUFA goal date of Q1 2027</b>, and plans to convene a PCNS Advisory Committee meeting for external input (date not yet announced). The company states the resubmission includes new supportive positive analyses, with no specific data disclosed.",
-      "note": "→ The oral rival closest to approval has restarted its review clock — see the new entries in results.json / exclusivity.json.",
-      "links": [
-        {
-          "label": "Form 8-K ↗ SEC 2026/10/22",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000083/bhvn-20261022.htm"
         }
       ]
     }

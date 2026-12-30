@@ -2,9 +2,25 @@
   {
     "date": "2026-12-30",
     "dateDisplay": "2026/12/30",
+    "tag": "補登 · 未上線內容與廣掃",
+    "level": "info",
+    "body": "部分每日掃描結果先前僅存於開發分支、未發布至本站，經逐筆去重並核對原始來源後補登。①<b>Biohaven troriluzole：FDA 訂於 2027/02/08 召開 PCNS 諮詢委員會</b>（聯邦公報 2026/12/15）；②文獻 4 則（SCA3 iPSC、SCA3 肺功能、SCA7 病患經驗、SCA37 機制）；③Larimar nomlabofusp 早期試驗 3 筆（開發歷程）。同時補做廣掃與新聞搜尋：新增<b>uniQure AMT-130 確認性 Ph3（NCT08000239）</b>，並更新其 BLA 審查狀態。仲恩、Vico、Arrowhead 未查得 12 月新公告；Lexeo、Design Therapeutics、PTC 之新聞搜尋未取得有效結果。Rovatirelin 早期試驗與深部腦刺激試驗依既有判定不收錄。",
+    "en": {
+      "tag": "Backfill · unpublished items and broad scan",
+      "body": "Some daily scan results had been held on development branches and not published here; they were de-duplicated, checked against original sources and added. (1) <b>Biohaven troriluzole: the FDA has scheduled a PCNS advisory committee for 2027/02/08</b> (Federal Register, 2026/12/15); (2) 4 papers (SCA3 iPSC, SCA3 pulmonary function, SCA7 patient experience, SCA37 mechanism); (3) 3 early Larimar nomlabofusp trials (development history). The broad scan and news search were also completed: added the <b>uniQure AMT-130 confirmatory Ph3 (NCT08000239)</b> and updated its BLA review status. No December announcements were found for Steminent, Vico or Arrowhead; news searches for Lexeo, Design Therapeutics and PTC returned no usable results. Early rovatirelin trials and deep brain stimulation trials remain excluded under earlier determinations.",
+      "linkLabel": "See Overview ↗"
+    },
+    "link": {
+      "label": "詳見 競品動態 ↗",
+      "tab": "ov"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "dateDisplay": "2026/12/30",
     "tag": "每日掃描 · 試驗更新",
     "level": "info",
-    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov五組適應症查詢：<b>NCT07870590（Graviton GV101，FA）</b>登錄於12/28更新，預估起始日由2026/11改為2026/12，狀態仍為尚未招募，已同步至試驗雷達；NCT02741440（SCA7自然史）與NCT04708431（SBMA自然史）屬觀察性研究，不收錄。PubMed命中1則（腺病毒載體基因治療綜述）與SCA療法追蹤無直接關聯，未收錄。本次未執行公司／產業新聞搜尋與主動發現新競品之廣掃。",
+    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov五組適應症查詢：<b>NCT07870590（Graviton GV101，FA）</b>登錄於12/28更新，預估起始日由2026/11改為2026/12，狀態仍為尚未招募，已同步至試驗雷達；NCT02741440（SCA7自然史）與NCT04708431（SBMA自然史）屬觀察性研究，不收錄。PubMed命中1則（腺病毒載體基因治療綜述）與SCA療法追蹤無直接關聯，未收錄。公司／產業新聞搜尋與廣掃於當日稍後補做，見上一筆。",
     "link": {
       "label": "詳見 臨床試驗雷達 ↗",
       "tab": "si",
@@ -12,7 +28,7 @@
     },
     "en": {
       "tag": "Daily scan · trial update",
-      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov five-indication queries: the registration of <b>NCT07870590 (Graviton GV101, FA)</b> was updated on 12/28, moving the estimated start from 2026/11 to 2026/12, status still Not yet recruiting; synchronised to the Trial Radar. NCT02741440 (SCA7 natural history) and NCT04708431 (SBMA natural history) are observational and were not added. One PubMed hit (a review of helper-dependent adenoviral gene therapy) had no direct relevance to tracked SCA therapies and was not added. Company and industry news searches and the broad scan for new entrants were not performed in this run.",
+      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov five-indication queries: the registration of <b>NCT07870590 (Graviton GV101, FA)</b> was updated on 12/28, moving the estimated start from 2026/11 to 2026/12, status still Not yet recruiting; synchronised to the Trial Radar. NCT02741440 (SCA7 natural history) and NCT04708431 (SBMA natural history) are observational and were not added. One PubMed hit (a review of helper-dependent adenoviral gene therapy) had no direct relevance to tracked SCA therapies and was not added. Company and industry news searches and the broad scan were completed later the same day; see the entry above.",
       "linkLabel": "See Trial Radar ↗"
     }
   },

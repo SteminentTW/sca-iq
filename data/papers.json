@@ -1,5 +1,77 @@
 [
   {
+    "id": "pubmed:43234582",
+    "date": "2026-12-23",
+    "dateDisplay": "2026/12/23",
+    "title": "An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron localization.",
+    "journal": "RNA · Figueiredo AS、Loureiro JR 等",
+    "tag": "SCA37 機制",
+    "note": "→ 探討 SCA37（DAB1 ATTTC 重複插入）RNA 聚集體隔離 NOVA2 的機制；基礎機制研究，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234582/",
+    "urlLabel": "論文 ↗ PubMed 43234582",
+    "en": {
+      "tag": "SCA37 mechanism",
+      "journal": "RNA · Figueiredo AS, Loureiro JR et al.",
+      "note": "→ Examines how SCA37 (DAB1 ATTTC repeat insertion) RNA aggregates sequester NOVA2; basic mechanistic research, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43234582"
+    }
+  },
+  {
+    "id": "pubmed:43253888",
+    "date": "2026-12-22",
+    "dateDisplay": "2026/12/22",
+    "title": "Generation of isogenic allele-specific ATXN3 knockout human iPSC lines for spinocerebellar ataxia type 3.",
+    "journal": "Stem Cell Research 2026;98:104159 · Grube M 等（DZNE／圖賓根大學）",
+    "tag": "SCA3 疾病模型 · iPSC",
+    "note": "→ 以 CRISPR/Cas9 建立四株同源 SCA3 病人 iPSC（親代株、正常或突變 ATXN3 單一等位基因剔除株、雙等位基因剔除株），可作為等位基因專一性療法之研究工具；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253888/",
+    "urlLabel": "論文 ↗ PubMed 43253888",
+    "en": {
+      "tag": "SCA3 disease model · iPSC",
+      "journal": "Stem Cell Research 2026;98:104159 · Grube M et al. (DZNE / University of Tübingen)",
+      "note": "→ Four isogenic SCA3 patient-derived iPSC lines generated with CRISPR/Cas9 (parental, wild-type- or mutant-allele ATXN3 knockout, and homozygous knockout), a research tool for allele-specific therapies; not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43253888"
+    }
+  },
+  {
+    "id": "pubmed:43200669",
+    "date": "2026-12-19",
+    "dateDisplay": "2026/12/19",
+    "title": "Behavioural and Multimodal Neuroimaging Correlates of Pulmonary Dysfunction in Spinocerebellar Ataxia Type 3.",
+    "journal": "Eur J Neurosci（2026 Dec）",
+    "tag": "SCA3 自然史／影像",
+    "note": "→ 探討SCA3肺功能異常之行為與多模態影像相關性，可作為終點／生物標記背景參考；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200669/",
+    "urlLabel": "論文 ↗ PubMed 43200669",
+    "en": {
+      "tag": "SCA3 natural history / imaging",
+      "journal": "Eur J Neurosci (2026 Dec)",
+      "note": "→ Behavioural and multimodal imaging correlates of pulmonary dysfunction in SCA3; background for endpoints and biomarkers, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43200669"
+    }
+  },
+  {
+    "id": "pubmed:43203378",
+    "date": "2026-12-17",
+    "dateDisplay": "2026/12/17",
+    "title": "Personal Experiences in the Health-Disease Process of Spinocerebellar Ataxia 7: A Phenomenological Study.",
+    "journal": "Cerebellum",
+    "tag": "SCA7 病患經驗",
+    "note": "→ SCA7病患疾病歷程之質性研究，可作為病患端負擔與照護需求背景；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203378/",
+    "urlLabel": "論文 ↗ PubMed 43203378",
+    "en": {
+      "tag": "SCA7 patient experience",
+      "journal": "Cerebellum",
+      "note": "→ Qualitative study of patient experience in SCA7; background on disease burden and care needs, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43203378"
+    }
+  },
+  {
     "id": "pubmed:43217882",
     "date": "2026-12-18",
     "dateDisplay": "2026/12/18",
