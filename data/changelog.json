@@ -4,7 +4,7 @@
     "dateDisplay": "2026/12/30",
     "tag": "每日掃描 · 試驗更新",
     "level": "info",
-    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov五組適應症查詢：<b>NCT07870590（Graviton GV101，FA）</b>登錄於12/28更新，預估起始日由2026/11改為2026/12，狀態仍為尚未招募，已同步至試驗雷達；NCT02741440（SCA7自然史）與NCT04708431（SBMA自然史）屬觀察性研究，不收錄。PubMed命中1則（腺病毒載體基因治療綜述）與SCA療法追蹤無直接關聯，未收錄。本次因環境規則，變更推送至指定開發分支，未直接推送 main。",
+    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov五組適應症查詢：<b>NCT07870590（Graviton GV101，FA）</b>登錄於12/28更新，預估起始日由2026/11改為2026/12，狀態仍為尚未招募，已同步至試驗雷達；NCT02741440（SCA7自然史）與NCT04708431（SBMA自然史）屬觀察性研究，不收錄。PubMed命中1則（腺病毒載體基因治療綜述）與SCA療法追蹤無直接關聯，未收錄。本次未執行公司／產業新聞搜尋與主動發現新競品之廣掃。",
     "link": {
       "label": "詳見 臨床試驗雷達 ↗",
       "tab": "si",
@@ -12,7 +12,7 @@
     },
     "en": {
       "tag": "Daily scan · trial update",
-      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov five-indication queries: the registration of <b>NCT07870590 (Graviton GV101, FA)</b> was updated on 12/28, moving the estimated start from 2026/11 to 2026/12, status still Not yet recruiting; synchronised to the Trial Radar. NCT02741440 (SCA7 natural history) and NCT04708431 (SBMA natural history) are observational and were not added. One PubMed hit (a review of helper-dependent adenoviral gene therapy) had no direct relevance to tracked SCA therapies and was not added. Per environment rules, changes were pushed to the designated development branch rather than main.",
+      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov five-indication queries: the registration of <b>NCT07870590 (Graviton GV101, FA)</b> was updated on 12/28, moving the estimated start from 2026/11 to 2026/12, status still Not yet recruiting; synchronised to the Trial Radar. NCT02741440 (SCA7 natural history) and NCT04708431 (SBMA natural history) are observational and were not added. One PubMed hit (a review of helper-dependent adenoviral gene therapy) had no direct relevance to tracked SCA therapies and was not added. Company and industry news searches and the broad scan for new entrants were not performed in this run.",
       "linkLabel": "See Trial Radar ↗"
     }
   },
