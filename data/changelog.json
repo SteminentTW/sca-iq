@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "dateDisplay": "2027/01/01",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "補掃 2026/12/31 漏跑日（上次發布日 2026/12/30）：CT.gov 五組適應症與 PubMed 近 4 天核對，無新增試驗或文獻（既有項目均已收錄；NCT02741440、NCT04708431 為純自然史觀察，依規則不收）。",
+    "en": {
+      "tag": "Daily scan",
+      "body": "Catch-up scan for the missed 2026-12-31 run (last publication 2026-12-30): ClinicalTrials.gov (five indications) and PubMed (last 4 days) reviewed; no new trials or papers (existing items already recorded; NCT02741440 and NCT04708431 are natural-history observational studies and are excluded by rule)."
+    }
+  },
+  {
     "date": "2026-12-30",
     "dateDisplay": "2026/12/30",
     "tag": "補登 · 未上線內容與廣掃",
