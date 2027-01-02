@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-03",
+    "dateDisplay": "2027/01/03",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "補掃 2027/01/02 漏跑日（main 上次發布日 2027/01/01）：CT.gov 五組適應症與 PubMed 近 5 天核對，無新增試驗或文獻（NCT07870590、NCT06672445 等既有項目已收錄；NCT07980557 為穿戴式裝置可行性研究，依規則不收；PubMed 43261383 SCA27B 自然史與 43259788 預印本之發表日期已逾 7 天或屬非療法研究，不收）。",
+    "en": {
+      "tag": "Daily scan",
+      "body": "Catch-up scan for the missed 2027-01-02 run (last publication on main: 2027-01-01): ClinicalTrials.gov (five indications) and PubMed (last 5 days) reviewed; no new trials or papers (NCT07870590, NCT06672445 and others already recorded; NCT07980557 is a wearable-device feasibility study, excluded by rule; PubMed 43261383 (SCA27B natural history) and 43259788 (preprint) have publication dates older than 7 days or are non-therapeutic, not added)."
+    }
+  },
+  {
     "date": "2027-01-02",
     "dateDisplay": "2027/01/02",
     "tag": "每日掃描",
